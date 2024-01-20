@@ -28,3 +28,7 @@ New, more powerful processors came onto the market and the Arduino SDK was adapt
 For the IoT4AQ workshop we use the ESP32-DevKitC-32 which features an ESP32-WROOM processor, provided by the Chinese company Espressif.
 
 ![The ESP32 CPU card](images/ESP32_CPU_card.png)
+
+As can be seen from the technical specifications below, the ESP32 is vastly more powerful than the Atmel AT328P used in the Arduino Uno. The board layout is different and Arduino shields will not fit on the ESP32-DevKitC-32. However it features a 32 bit dual core (two processors running in parallel) processor running at 240 MHz (to be compare to 16 MHz for the Arduino). In addition to the sensor and actuator interfaces it also provide a WiFi and BlueTooth interface, one of which is needed for IoT systems, giving access to the Internet.
+
+![ESP32 technical specifications](images/esp32specs.png)
