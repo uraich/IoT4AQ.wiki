@@ -9,4 +9,5 @@ The development of the Arduino Ecosystem provided a major step in bringing the u
 * The Arduino SDK (Software Development Kit), an integrated development environment (IDE) featuring an editor (allowing you to write he source code and saving it onto a file on the PC), a compiler that can be started with a simple push of a button and an upload facility transferring the binary code, created by the SDK on the PC, to the micro-controller hardware.
 
 The photo below shows the Arduino Uno CPU card.
+
 ![Photo of Arduino Uli](images/Arduino_Uno.png)
