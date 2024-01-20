@@ -29,13 +29,5 @@ c = a+b;   // Calculates the sum of a and b and assigns the variable c with the 
 Now that we know how to perform some simple arithmetic, how can we get at the results?
 The Arduino has function for a Serial device onto which we can print the result. Before using it we must define the speed of data transmission, after that we can print the result:
 
-Serial.begin(115200); // open the serial port at a speed of 115200 baud (bits per second)
-while (!Serial)       // we will explain this later
-   delay(10);
-Serial.print("The result of the addition: "); // when issuing "print" the net character will be printed on the same line
-Serial.print(a);                             
-Serial.print(" + ");
-Serial.print(b);
-Serial.print(" = ");
-Serial.println(c);                            // when issuing "println" the next character will be printed at the beginning of the next line
+
  
