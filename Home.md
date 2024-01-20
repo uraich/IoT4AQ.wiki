@@ -8,4 +8,4 @@ Part of the IoT4AQ project was a 2 day hands-on workshop during which a simple A
 * a LCD2004 character display with I2C interface
 * a SD card reader
 
-At first an very basic review of the C++ programming language and the Arduino SDK is given. After that small evaluation programs for each of the above devices are developed and finally the code is combined into a full system.
+At first a very basic review of the C++ programming language and the Arduino SDK is given. After that, small evaluation programs for each of the above devices are developed and finally the code is combined into a full system.
