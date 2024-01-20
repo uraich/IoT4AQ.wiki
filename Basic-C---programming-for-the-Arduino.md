@@ -4,3 +4,38 @@ When programming for the ESP32 DevKit we must select the corresponding ESP32 boa
 When we start writing a new program File->New Sketch (and Arduino program is called a _sketch_) this is what we will see:
 
 ![Arduino program layout](images/prog_layout.png)
+
+The structure of a micro-controller program is always the same. There is a block of code which initializes the hardware and maybe some variables. This code, the function void setup() is executed only once. Then there is the void loop() function, which is executed repeatedly. All instructions in this function (for the moment there are none) are sequentially executed and when we get to the end of the code, we jumps back to its beginning and execute the code again. This is done forever (or until we switch off the machine or load another program).
+We see more about how functions work, later in this chapter.
+
+## Variables and assignments
+Variables can be seen as locations in memory into which we can store values. These locations are named. Let's say we want to write a program that adds 2 integer numbers, then these numbers will be stored in variables that must be declared before being used. 
+
+Variable have a type and a name and can be assigned a value. Here is a list of some C++ types:
+* int:   integer value
+* float: floating point (real) value. Here the floating point value is coded in 32 bits
+* double: double precision floating point values coded in 64 bits.
+* bool:  boolean values that can only take the values _true_ or _false_. In fact boolean variables can have the value zero, in which case they represent _false_ or any non-zero value, which is interpreted as _true_.
+* char: characters. These are letters coded in ASCII code.
+There are quite a few more types, and in fact you can define your own types, but this we will see later.
+
+Once the variable is declared, we can assign it a value:
+
+int a,b,c; // The double / designates a comment. A code line is always terminated be a ";"
+a = 5;
+b = 7;
+c = a+b;   // Calculates the sum of a and b and assigns the variable c with the result. 
+           // Of course you also have the operators "-", "*", "/" for subtraction, multiplication and division.
+Now that we know how to perform some simple arithmetic, how can we get at the results?
+The Arduino has function for a Serial device onto which we can print the result. Before using it we must define the speed of data transmission, after that we can print the result:
+
+Serial.begin(115200); // open the serial port at a speed of 115200 baud (bits per second)
+while (!Serial)       // we will explain this later
+   delay(10);
+Serial.print("The result of the addition: "); // when issuing "print" the net character will be printed on the same line
+Serial.print(a);                             
+Serial.print(" + ");
+Serial.print(b);
+Serial.print(" = ");
+Serial.println(c);                            // when issuing "println" the next character will be printed at the beginning of the next line
+ 
