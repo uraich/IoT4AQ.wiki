@@ -7,3 +7,6 @@ In order to facilitate the programming task, high level languages have been inve
 The development of the Arduino Ecosystem provided a major step in bringing the use of micro-controllers to the general public. It consists of two parts:
 * The Arduino Uno CPU card, based on the Atmel AT328P processor, an 8 bit CPU, a USB to serial connection for programming and serial output as well as a standardized I/O connector, allowing to create piggy back interface cards, so-called Arduino shields.
 * The Arduino SDK (Software Development Kit), an integrated development environment (IDE) featuring an editor (allowing you to write he source code and saving it onto a file on the PC), a compiler that can be started with a simple push of a button and an upload facility transferring the binary code, created by the SDK on the PC, to the micro-controller hardware.
+
+The photo below shows the Arduino Uno CPU card.
+![Photo of Arduino Uli](images/Arduino_Uno.png)
