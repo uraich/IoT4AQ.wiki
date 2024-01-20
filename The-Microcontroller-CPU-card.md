@@ -24,7 +24,7 @@ are all available.
 
 The typical cost of an Arduino Uno board is around 4 US$.
 ## The ESP32
-New, more powerful processors came onto the market and, even though the Arduino Uno is still largely used, the Arduino SDK was adapted to these micro-controllers. As we said above, a different processor means a different instruction set, which implies a different compiler. The Arduino SDK can therefore be extended to accommodate this new compiler and a different upload facility. For the used of the Arduino SDK the way to compile (a simple button click) and upload the code stays the same even though the programs running in the background are different.
+New, more powerful processors came onto the market and the Arduino SDK was adapted to these more modern micro-controllers. Nevertheless, the Arduino Uno is still widely used. As we said above, a different processor means a different instruction set, which implies a different compiler. The Arduino SDK can therefore be extended to accommodate this new compiler and a different upload facility. For the user of the Arduino SDK the way to compile (a simple button click) and upload the code stays the same, even though the underlying programs running in the background are different.
 For the IoT4AQ workshop we use the ESP32-DevKitC-32 which features an ESP32-WROOM processor, provided by the Chinese company Espressif.
 
 ![The ESP32 CPU card](images/ESP32_CPU_card.png)
