@@ -37,3 +37,5 @@ The ESP32-DevKitC-32 provides two buttons, one of the to reset the CPU and the o
 
 Then there are two LEDS. One of them indicates power, while the other one is connected to GPIO 2 and can be user programmed.
 To terminate this chapter we give the pin out of the CPU which is needed to interface external devices to the board. We will see details of this later.
+
+![ESP32 pinout](images/esp32-devkitC-v4-pinout.png)
