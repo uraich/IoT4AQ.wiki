@@ -12,6 +12,19 @@ The photo below shows the Arduino Uno CPU card.
 
 ![Photo of Arduino Uli](images/Arduino_Uno.png)
 
-As can be seen in the technical specifications below, the Arduino Uno has only an 8-bit CPU and does not have a network connection (more modern versions do have a WiFi interface). It runs at 16 MHz, which is relatively slow compared with other, more modern machines, and the amount of flash memory and RAM is pretty limited.
+As can be seen in the technical specifications below, the Arduino Uno has only an 8-bit CPU and does not have a network connection (more modern versions do have a WiFi interface). It runs at 16 MHz, which is relatively slow compared with other, more modern machines, and the amount of flash memory and RAM is pretty limited. On the other hand all important I/O interfaces:
+* GPIO: general purpose digital I/O pins
+* PWM: pins providing Pulse Width Modulation (we will see this later)
+* ADC: Analogue to Digital Conversion
+* I2C: an instrumentation bus used by many sensors and actuators
+* SPI: a bus used by fast devices like displays
+are all available.
 
 ![Technical Specifications of Arduino Uno ](images/uno_specs.png)
+
+The typical cost of an Arduino Uno board is around 4 US$.
+## The ESP32
+New, more powerful processors came onto the market and, even though the Arduino Uno is still largely used, the Arduino SDK was adapted to these micro-controllers. As we said above, a different processor means a different instruction set, which implies a different compiler. The Arduino SDK can therefore be extended to accommodate this new compiler and a different upload facility. For the used of the Arduino SDK the way to compile (a simple button click) and upload the code stays the same even though the programs running in the background are different.
+For the IoT4AQ workshop we use the ESP32-DevKitC-32 which features an ESP32-WROOM processor, provided by the Chinese company Espressif.
+
+![The ESP32 CPU card](ESP32_CPU_card.png)
