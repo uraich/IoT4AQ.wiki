@@ -1,5 +1,5 @@
 # The Iot4AQ Workshop Manual
-* [Home] [home]
+* [Introduction] [home]
 * [The Micro-controller CPU card] [cpu]
 * [Basic Arduino Programming[ [basic]
 
