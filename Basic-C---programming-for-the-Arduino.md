@@ -27,7 +27,8 @@ Once the variable is declared, we can assign it a value:
     c = a+b;   // Calculates the sum of a and b and assigns the variable c with the result. 
                // Of course you also have the operators "-", "*", "/" for subtraction, multiplication and division.
 Now that we know how to perform some simple arithmetic, how can we get at the results?
-The Arduino has function for a Serial device onto which we can print the result. Before using it we must define the speed of data transmission, after that we can print the result:
+The Arduino has function for a Serial device onto which we can print the result. Before using it we must define the speed of data transmission, after that we can print:
+
     void setup() {
         Serial.begin(115200);  // open the serial port with a speed of 115200 baud (bits per second)
         while (!Serial)        // as long as the Serial port is not ready, wait for 10 ms (we will see loops in a minute)
@@ -36,6 +37,7 @@ The Arduino has function for a Serial device onto which we can print the result.
 This code, as it is only executed once, goes into the setup() function.
 
 Then we can put our calculations into the loop function:
+
     void loop() {
         int a,b,c; // declare the variables a,b,c as integers
         a = 7;
