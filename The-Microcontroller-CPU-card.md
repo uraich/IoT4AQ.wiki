@@ -11,3 +11,7 @@ The development of the Arduino Ecosystem provided a major step in bringing the u
 The photo below shows the Arduino Uno CPU card.
 
 ![Photo of Arduino Uli](images/Arduino_Uno.png)
+
+As can be seen in the technical specifications below, the Arduino Uno has only an 8-bit CPU and does not have a network connection (more modern versions do have a WiFi interface). It runs at 16 MHz, which is relatively slow compared with other, more modern machines, and the amount of flash memory and RAM is pretty limited.
+
+![Technical Specifications of Arduino Uno ](images/uno_specs.png)
