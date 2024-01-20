@@ -32,3 +32,8 @@ For the IoT4AQ workshop we use the ESP32-DevKitC-32 which features an ESP32-WROO
 As can be seen from the technical specifications below, the ESP32 is vastly more powerful than the Atmel AT328P used in the Arduino Uno. The board layout is different and Arduino shields will not fit on the ESP32-DevKitC-32. However it features a 32 bit dual core (two processors running in parallel) processor running at 240 MHz (to be compare to 16 MHz for the Arduino). In addition to the sensor and actuator interfaces it also provide a WiFi and BlueTooth interface, one of which is needed for IoT systems, giving access to the Internet.
 
 ![ESP32 technical specifications](images/esp32specs.png)
+
+The ESP32-DevKitC-32 provides two buttons, one of the to reset the CPU and the other one to put the ESP32 into flash programming mode. On most ESP32 boards a signal of the serial line is used to switch to programming mode and the button is not really needed for this purpose. Once a program is running normally the state of the button can be read on the GPIO 0 line.
+
+Then there are two LEDS. One of them indicates power, while the other one is connected to GPIO 2 and can be user programmed.
+To terminate this chapter we give the pin out of the CPU which is needed to interface external devices to the board. We will see details of this later.
