@@ -1,5 +1,6 @@
 # Introduction
 In the past, micro-processors only contained the CPU (Central Processing Unit) and it had interfaces to external memory (non-volatile: ROM Read Only Memory and volatile RAM: Random Access Memory) and I/O (Input / Output) modules. Modern micro-controllers provide all this on a single chip.
+
 CPUs only understand binary coded instructions and each CPU uses its own instruction set. Formally programs were written in assembly language, which is a one to one translation between human readable code and the binary machine code. This implies that the programmer had to understand all the details of the processor and its instruction set and a program written for one machine would not run on the other. This can be a daunting task knowing that a 3 US$ processor is described in a manual that easily exceeds 1000 pages.
 In order to facilitate the programming task, high level languages have been invented (we will use C/C++ for our project) which abstract the programming problem giving the programmer a tool in which he can (more) easily express the algorithm he wants to implement. In this case a compiler is needed to convert the high level program into assembly language for the target processor and finally into its binary machine code.
 ## A Micro-Controller, that can be programmed by anybody  
