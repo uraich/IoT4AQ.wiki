@@ -21,13 +21,34 @@ There are quite a few more types, and in fact you can define your own types, but
 
 Once the variable is declared, we can assign it a value:
 
-int a,b,c; // The double / designates a comment. A code line is always terminated be a ";"
-a = 5;
-b = 7;
-c = a+b;   // Calculates the sum of a and b and assigns the variable c with the result. 
-           // Of course you also have the operators "-", "*", "/" for subtraction, multiplication and division.
+    int a,b,c; // The double / designates a comment. A code line is always terminated be a ";"
+    a = 5;
+    b = 7;
+    c = a+b;   // Calculates the sum of a and b and assigns the variable c with the result. 
+               // Of course you also have the operators "-", "*", "/" for subtraction, multiplication and division.
 Now that we know how to perform some simple arithmetic, how can we get at the results?
 The Arduino has function for a Serial device onto which we can print the result. Before using it we must define the speed of data transmission, after that we can print the result:
+    void setup() {
+        Serial.begin(115200);  // open the serial port with a speed of 115200 baud (bits per second)
+        while (!Serial)        // as long as the Serial port is not ready, wait for 10 ms (we will see loops in a minute)
+            delay(10);
+    }
+This code, as it is only executed once, goes into the setup() function.
 
+Then we can put our calculations into the loop function:
+    void loop() {
+        int a,b,c; // declare the variables a,b,c as integers
+        a = 7;
+        b = 5;
+        c = a + b;
+        Serial.print("The result of the addition: "); // This is a text string. With print, the next character is printed on the same line
+        Serial.print(a);                              // Prints the contents (value) of variable a
+        Serial.print(" + ");                          // Again a text string
+        Serial.print(b);                              // the value of b
+        Serial.print(" = ");                          // again text
+        Serial.print(c);                              // and finally the result of the addition which was saved in variable c
+        delay(10000);                                 // wait for 10s (10000 ms) before we do the calculation again
+                                                      // remember that the code in loop() is repeated
+    }
 
  
