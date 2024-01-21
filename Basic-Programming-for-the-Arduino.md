@@ -57,6 +57,8 @@ Once you finished editing the program it must be compiled into binary code for t
 
 The compiler is started with the top left button on the Arduino SDK (the one with the tick mark). The button to the right, the one with the right arrow, will compile and upload the program. To see the serial output push the button to the far right, the one with the circle.
 
+![First Arduino program](images/first_prog.png)
+
 Even though statements like
     c = a + b; 
 look like a mathematical expression, they are not. You can see that easily when looking at the perfectly valid statement
