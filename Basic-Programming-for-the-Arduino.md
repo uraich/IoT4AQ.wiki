@@ -59,6 +59,7 @@ The compiler is started with the top left button on the Arduino SDK (the one wit
 
 ![First Arduino program](images/first_prog.png)
 
+The first few lines on the serial monitor are boot messages from the ESP32. After that you see the output of the program.
 Even though statements like
     c = a + b; 
 look like a mathematical expression, they are not. You can see that easily when looking at the perfectly valid statement
@@ -163,3 +164,26 @@ We could have written the factorial code like this:
     factorial = 1;
     for (i=1; i<11;i++) // again i must be declared to be of type integer
         factorial *= i;
+### Functions
+We have already seen two functions: void setup() and void loop(). Now we will discuss how you can write your own functions. Just like variables, functions have a type and must be declared before you can use them. Generally, a function has a number of input parameters and an output value, which can be of any type. The functions we have seen so far are declared _void_, which means that they do not return any value and the bracket () is empty, which means that they do not use any parameter.
+Now let's look at a simple example in which we want to calculate a straight line. The mathematical formula is:
+
+    y = mx + b
+where m is the slope and b is the intercept of the y-axis. In order to calculate such a line we need a function that takes m, b and x as parameters and that returns y:
+
+    float line(float m,float b,float x) {
+        return (m*x + b);
+    }
+Now we can calculate and print the value of y for 100 different values of x:
+
+    void loop() {
+        float m = 2.0;  // declares and initializes the variable
+        float b = 1.0;
+        float x;
+        for (int i=0; i<100; i++) {
+            x = 0.1 * i; // x takes values from 0 .. 10
+            Serial.print("y = ");
+            Serial.println(line(m,b,x);
+            delay(10);   //
+        } 
+    }
