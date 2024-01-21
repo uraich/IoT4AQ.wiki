@@ -188,5 +188,7 @@ Now we can calculate and print the value of y for 50 different values of x:
         }
     delay(10000); // wait 10s before doing it again 
     }
+Nicer than just seeing the number fly by on the serial monitor, is plotting them. You can do that through the second top button on the Arduino SDK, the one that is shown with the symbol of an electronic signal.
+
 
 ![The line plotting program](images/line.png)
