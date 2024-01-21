@@ -117,7 +117,7 @@ In the case of
 Serial is a boolean variable which turns _true_ when the serial port gets ready. The "!" mark designates inversion. Therefore the statement says: if the serial port is **not** ready, wait for 10 ms. It may be ready by then.
 Conditions often imply comparison and there is a series of comparison operators: "<", ">", "==", "!=" for smaller, bigger, equal and not equal.
  
-## Loops
+### Loops
 Normally program statements are executed sequentially but often a series of statements must be executed many times. This is accomplished by loops. Since loops are a very important concept in programming several types of loops are available in C++. We look only at the most common ones.
 ### The while loop
 The while loop is executed as long as a condition is fulfilled. Its layout is
