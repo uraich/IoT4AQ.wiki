@@ -55,7 +55,7 @@ Then we can put our calculations into the loop function:
 
 Once you finished editing the program it must be compiled into binary code for the ESP32 processor. Before doing this, the compiler checks that your source code is syntactically correct and it will print error messages if not, abandoning generation of the binary code. Did you mistype a variable name? Did you forget a semi-colon at the end of the statement? 
 
-The compiler is started with the top left button on the Arduino SDK (the one with the tick mark). The button to the right, the one with the right arrow, will compile and upload the program. To see the serial output push the button to the far right, the one with the circle.
+The compiler is started with the top left button on the Arduino SDK (the one with the tick mark). The button to the right, the one with the right arrow, will compile, upload and start the program, resetting the ESP32. To see the serial output push the button to the far right, the one with the circle.
 
 ![First Arduino program](images/first_prog.png)
 
