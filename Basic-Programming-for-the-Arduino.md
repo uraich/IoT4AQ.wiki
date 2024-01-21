@@ -27,7 +27,7 @@ Once the variable is declared, we can assign it a value:
     c = a+b;   // Calculates the sum of a and b and assigns the variable c with the result. 
                // Of course you also have the operators "-", "*", "/" for subtraction, multiplication and division.
 Now that we know how to perform some simple arithmetic, how can we get at the results?
-The Arduino has function for a Serial device onto which we can print the result. Before using it we must define the speed of data transmission, after that we can print:
+The Arduino has functions for a Serial device onto which we can print the result. Before using it we must define the speed of data transmission, after that we can print:
 
     void setup() {
         Serial.begin(115200);  // open the serial port with a speed of 115200 baud (bits per second)
@@ -53,4 +53,4 @@ Then we can put our calculations into the loop function:
                                                       // remember that the code in loop() is repeated
     }
 
- 
+Once you finished editing the program it must be compiled into binary code for the ESP32 processor. Before doing this, the compiler checks that your source code is syntactically correct and it will print error messages if not and abandon generation of the binary code. Did you mistype a variable name? Did you forget a semi-colon at the end of the statement?  
