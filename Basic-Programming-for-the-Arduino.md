@@ -174,13 +174,13 @@ where m is the slope and b is the intercept of the y-axis. In order to calculate
     float line(float m,float b,float x) {
         return (m*x + b);
     }
-Now we can calculate and print the value of y for 100 different values of x:
+Now we can calculate and print the value of y for 50 different values of x:
 
     void loop() {
         float slope = 2.0;  // declares and initializes the variable
         float y_intersect = 1.0;
         float x;
-        for (int i=0; i<100; i++) {
+        for (int i=0; i<50; i++) {
             x = 0.1 * i; // x takes values from 0 .. 10
             Serial.print("y = ");
             Serial.println(line(slope, y_intersect, x);
