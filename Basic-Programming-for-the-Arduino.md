@@ -53,4 +53,22 @@ Then we can put our calculations into the loop function:
                                                       // remember that the code in loop() is repeated
     }
 
-Once you finished editing the program it must be compiled into binary code for the ESP32 processor. Before doing this, the compiler checks that your source code is syntactically correct and it will print error messages if not and abandon generation of the binary code. Did you mistype a variable name? Did you forget a semi-colon at the end of the statement?  
+Once you finished editing the program it must be compiled into binary code for the ESP32 processor. Before doing this, the compiler checks that your source code is syntactically correct and it will print error messages if not and abandon generation of the binary code. Did you mistype a variable name? Did you forget a semi-colon at the end of the statement? The compiler is started with the top left button on the Arduino (the one with the tick mark). The button to the right, the one with the right arrow, will compile and upload the program. To see the serial output push the button to the far right, the one with the circle.
+Even though statements like
+    c = a + b; 
+look like a mathematical express, they are not. You can see that easily when looking at the perfectly valid statement
+    a = a + 5
+which makes no sense when interpreted as a mathematical equation. In C++ the statement means:
+* get the value of a (which in our case is 7)
+* add 5 to it
+* save the result in the variable a
+Therefore the value of variable a will be 12 after execution of the statement. Adding a constant value to a variable is very common and C++ provides an abbreviation:
+    a += 5;
+The same is true for subtraction, multiplication ...
+
+Even more common is incrementing a value (by 1) which can be written 
+    a++;
+or 
+    a--;
+when decrementing the value.
+
