@@ -185,5 +185,8 @@ Now we can calculate and print the value of y for 50 different values of x:
             Serial.print("y = ");
             Serial.println(line(slope, y_intersect, x);
             delay(10);   //
-        } 
+        }
+    delay(10000); // wait 10s before doing it again 
     }
+
+![The line plotting program](images/line.png)
