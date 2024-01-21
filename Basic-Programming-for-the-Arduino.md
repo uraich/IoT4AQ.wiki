@@ -73,7 +73,7 @@ Therefore the value of variable a will be 12 after execution of the statement. A
     a += 5;
 The same is true for subtraction, multiplication ...
 
-Even more common is incrementing a value (by 1) which can be written
+Even more common is incrementing or decrementing a value (by 1) which can be written
  
     a++;
 or 
@@ -81,3 +81,19 @@ or
     a--;
 when decrementing the value.
 
+## Conditions
+In our first code we have already seen a conditional statement, which was not eexplained:
+
+    if (!Serial)
+        delay(10);
+Conditional statements have the form
+
+    if (condition)  // if a single statement is executed when the condition evaluates to true
+        statement;
+or
+
+    if (condition) { // if the true condition results in the execution of a block of statements
+        statement 1;
+        statement 2;
+        ...
+    }
