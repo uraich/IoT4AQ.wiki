@@ -125,7 +125,7 @@ The while loop is executed as long as a condition is fulfilled. Its layout is
     while (condition) {
         statements ...
     }
-Example:
+Here is a simple example calculating the factorial of 10 using a while loop:
 
     count = 1;
     factorial = 1;
@@ -136,4 +136,20 @@ Example:
     Serial.print("10! = ");
     Serial.print(factorial);
 
+You can of course easily create an endless loop when setting the condition to _true_:
+
+    while (true) {
+        statements...
+    }
+
+You can break out of the while loop when a certain condition is true within the while loop. We could have written the above example also like this:
+
+    while (true) {
+        factorial *= count; // this is the same as factorial = factorial*count
+        count++;
+        if (count > 10)
+            break;
+    }
+    Serial.print("10! = ");
+    Serial.print(factorial);
    
