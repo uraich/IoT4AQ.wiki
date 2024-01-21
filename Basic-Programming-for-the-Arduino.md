@@ -129,7 +129,7 @@ Here is a simple example calculating the factorial of 10 using a while loop:
 
     count = 1;
     factorial = 1;
-    while (count < 10) {
+    while (count < 11) {    // it is executed up to 10
         factorial *= count; // this is the same as factorial = factorial*count
         count++;
     }
@@ -142,8 +142,9 @@ You can of course easily create an endless loop when setting the condition to _t
         statements...
     }
 
-You can break out of the while loop when a certain condition is true within the while loop. We could have written the above example also like this:
+You can break out of the while loop when a certain condition is true within the while loop. We could have written the above example also like this (of course factorial and count must be declared to be integer variables before):
 
+    count = 1;
     while (true) {
         factorial *= count; // this is the same as factorial = factorial*count
         count++;
@@ -152,4 +153,13 @@ You can break out of the while loop when a certain condition is true within the 
     }
     Serial.print("10! = ");
     Serial.print(factorial);
-   
+## For Loops
+It is very common that a loop must be executed a fixed number of times (see the example above, where we execute the loop 10 times). In this case we can use a _for loop_, which has the following structure:
+    for (i=0; i<10;i++) {
+        statements ...
+    }
+We could have written the factorial code like this:
+
+    factorial = 1;
+    for (i=1; i<11;i++) // again i must be declared to be of type integer
+        factorial *= i;
