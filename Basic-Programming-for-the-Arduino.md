@@ -62,18 +62,22 @@ The compiler is started with the top left button on the Arduino SDK (the one wit
 Even though statements like
     c = a + b; 
 look like a mathematical expression, they are not. You can see that easily when looking at the perfectly valid statement
+
     a = a + 5;
 which makes no sense when interpreted as a mathematical equation. In C++ the statement means:
 * get the value of a (which in our case is 7)
 * add 5 to it
 * save the result in the variable a
 Therefore the value of variable a will be 12 after execution of the statement. Adding a constant value to a variable is very common and C++ provides an abbreviation:
+
     a += 5;
 The same is true for subtraction, multiplication ...
 
-Even more common is incrementing a value (by 1) which can be written 
+Even more common is incrementing a value (by 1) which can be written
+ 
     a++;
 or 
+
     a--;
 when decrementing the value.
 
