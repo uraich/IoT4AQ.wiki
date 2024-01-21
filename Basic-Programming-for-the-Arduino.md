@@ -198,7 +198,7 @@ If you have a number of values of the same type, then you can assembles these in
 
     int my_array[10]; // defines an array of 10 integer values.
 
-After declaration you can access the individual elements through an index. In the above example the index will run from zero to 9 (in contrast to our usual counting, which start be 1, in most programming languages we start counting from zero)
+After declaration you can access the individual elements through an index. In the above example the index will run from zero to 9 (in contrast to our usual counting, which start by 1, in most programming languages we start counting from zero)
 Now we could fill our array with:
 
     for (i=0;i<10;i++)
