@@ -97,3 +97,21 @@ or
         statement 2;
         ...
     }
+
+More complex conditional statements can be implemented with:
+
+    if (condition) {
+        statements ...
+    }
+    else if (condition) {
+        statements ...
+    }
+    else {
+        statements ...
+    }
+
+In the case of 
+
+    if (!Serial)
+        delay(10);
+Serial is a boolean variable which turns _true _ when the serial port gets ready. The "!" mark designates inversion. Therefore the statement says: if the serial port is **not** ready, wait for 10 ms. It may be ready be then.
