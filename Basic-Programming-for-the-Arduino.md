@@ -192,3 +192,19 @@ Nicer than just seeing the number fly by on the serial monitor, is plotting them
 
 
 ![The line plotting program](images/line.png)
+
+## Arrays, Character Strings and Pointers
+If you have a number of values of the same type, then you can assembles these into arrays.
+
+    int my_array[10]; // defines an array of 10 integer values.
+
+After declaration you can access the individual elements through an index. In the above example the index will run from zero to 9 (in contrast to our usual counting, which start be 1, in most programming languages we start counting from zero)
+Now we could fill our array with:
+
+    for (i=0;i<10;i++)
+        my_array[i] = 2*i + 3;
+
+Of course we can also recuperate the values from the array with
+
+    a = my_array[7]; // getting the 8th value from the array (remember, we start counting from zero!)
+
