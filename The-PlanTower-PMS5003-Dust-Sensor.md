@@ -56,6 +56,7 @@ From the raw data we can easily extract the data word of valid PMS5003 values:
                                                    // but the principle is the same
     }
 The result words are saved in a data structure, which maps to the protocol layout:
+
     typedef struct pms5003Data {
         char header[2];
         uint16_t framelength;
