@@ -109,12 +109,13 @@ C++ has operators that allow bit-wise logical operations, namely
 * ">>": shift right.
 
 If we have 2 bytes with the values 0x37 and the value 0x82. What will be result of 
+
     uint8_t a = 0x37;   //uint8_t is a data type the stands for unsigned integer of 8 bits.
     uint8_t b = 0x82;
     uint8_t c = a | b;
     uint8_t d = a & b;
 
-Let' write down the two values in bits: 0011 0111, this is 0x37 and 1000 0010 is 0x82. If now we "or" each bit we will get 1011 0111 which, written in hex notation gives us 0xb7
+Let's write down the two values in bits: 0011 0111, this is 0x37 and 1000 0010 is 0x82. If now we "or" each bit we will get 1011 0111 which, written in hex notation gives us 0xb7
 If we "and" the two numbers we get 0000 0010 which is 0x02.
 If we shift the 0x37 by one bit:#
 
