@@ -157,6 +157,7 @@ The result words are saved in a data structure, which maps to the protocol layou
 
 All there is left to do is the calculation of the checksum and this is pretty simple. We must add all entries in the raw data structure except of the reserved bytes and the checksum itself. Then we compare the result with the checksum entry of the pms5003Data structure.
 Here are the methods (functions) of the PMS5003 class:
+
     uint8_t      *readRaw();
     void         printRaw(uint8_t *);
     void         printMsg(pms5003Data *);
