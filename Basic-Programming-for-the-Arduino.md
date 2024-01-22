@@ -217,7 +217,7 @@ In C, strings are implemented as character arrays. Characters are coded in bytes
 * compare strings: strcmp(str1,str2)
 
 ### Pointers
-Pointers are a concept that is usually very difficult to grasp be programming beginners. A pointer is indicate by a "*" before the name of the variable. In this case the variable does not contain the value and it contains the address (position in memory) where to find the value.
+Pointers are a concept that is usually very difficult to grasp by programming beginners. A pointer is indicated by a "*" before the name of the variable. In this case the variable does not contain the value but it contains the address (position in memory) where to find the value.
 When you want to access the variable itself then you use the de-referencing operator "*".
 
 Example:
@@ -226,8 +226,9 @@ Example:
     char *helloPtr;    // declaration of the pointer variable (it is not initialized yet)
     char c; 
     helloPtr = hello;  // helloPtr now contains the memory address of the first character of the hello[] string
-                       // c will now have the value 'H'
+  
     c = *helloPtr;     // get the character that is pointed to by helloPtr and put it into the variable c
+                       // c will now have the value 'H'
     Serial.print(c);
     // if you now increment the pointer, it will point to the next element in the character array, which is 'e'
     helloPtr++;        // The pointer is incremented, the string that it points to is not modified
@@ -237,7 +238,7 @@ We can also easily use the pointer to traverse all the character array, print al
 
     char *hello = "Hello World!";  // This time we define a pointer to a constant character array
                                    // We could also define it as we did before
-    char *helloPtr = hello;        // hello and helloPtr now point to the same memory location
+    char *helloPtr = hello;        // hello and helloPtr now point to the same memory location, they are equal
     while (*helloPtr != 0) 
         Serial.print(*helloPtr++); // print the character that helloPtr points to and increment the pointer afterwards
                                    // it now points to the next character
