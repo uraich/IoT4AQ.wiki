@@ -65,6 +65,7 @@ If we define this data structure as a new data type, access becomes easier:
     mystruct s;
 
 We can also define a pointer to this data structure:
+
     mystruct *structPtr;
     structPtr -> a = 7;
     structPtr -> b = 5;
