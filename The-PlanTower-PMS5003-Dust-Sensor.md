@@ -44,6 +44,31 @@ The table below shows the meaning of each data word:
 | 28..29            |                          | reserved                                      |
 | 30..31            |                          | checksum                                      |  
 
+## A bit more on C++ programming
+C++ does not only use arrays as composite data types but also structure. In a structure, each element has a name:
+
+    struct mystruc {
+        int a;
+        int b;
+    }
+To declare a variable of this datatype we would write
+
+    struct mystruct s;
+    s.a = 7;
+    s.b = 5;
+If we define this data structure as a new data type, the access becomes easier:
+
+    typedef struct mystruc {
+        int a;
+        int b;
+    }
+    mystruct s;
+
+We can also define a pointer to this data structure:
+    mystruct *structPtr;
+    structPtr -> a = 7;
+    structPtr -> b = 5;
+
 ## The library
 It is not particularly difficult to read the PMS5003 protocol and to extract the values. Nevertheless we provide a library, which makes it extremely simple to get at the results. Here is how it works:
 
