@@ -45,6 +45,7 @@ The table below shows the meaning of each data word:
 | 30..31            |                          | checksum                                      |  
 
 ## A bit more on C++ programming
+### Data structures
 C++ does not only use arrays as composite data types but also structures. In a structure, each element has a name:
 
     struct mystruc {
@@ -70,6 +71,34 @@ We can also define a pointer to this data structure:
     structPtr -> a = 7;
     structPtr -> b = 5;
 
+### Bit-wise logical operations
+#### A word on data encoding
+As we said in the chapter on CPUs, computers only understand digital data. Memory locations can be 32 or even 64 bits wide, but access to single bytes is usually possible. A single byte stores 8 bits of data.
+Let's have a look a 4 bits only. How many combinations of zeros and ones can we construct from 4 bits?
+| bit combination | decimal value | hexadecimal value |
+|:---------------:|:-------------:|:-----------------:|
+|0000             | 0             | 0x00              |
+|0001             | 1             | 0x01              |
+|0010             | 2             | 0x02              |
+|0011             | 3             | 0x03              |
+|0100             | 4             | 0x04              |
+|0101             | 5             | 0x05              |
+|0110             | 6             | 0x06              |
+|0111             | 7             | 0x07              |
+|1000             | 8             | 0x08              |
+|1001             | 9             | 0x09              |
+|1020             | 10            | 0x0a              |
+|1011             | 11            | 0x0b              |
+|1100             | 12            | 0x0c              |
+|1101             | 13            | 0x0d              |
+|1110             | 14            | 0x0e              |
+|1111             | 15            | 0x0f              |
+We see that in 4 bits be can have 16 combinations and for this reason computer scientists often do not calculate in base 10 (as we usually do) but in base 16, the hexadecimal number system indicated by the "0x" in front of the number.
+This means that the carry over does not happen at the number 9 but at the number 0xf = 15.
+Let's do a quick calculation: What is 0x18 + 0x18? 
+
+Since 8 + 8 = 18 and we have the carry over at 15 we get 0x30. Fortunately there are a number of calculator which can calculate in number base 8 and 16.
+C++ has operators that allow bit-wise logical operations 
 ## The library
 It is not particularly difficult to read the PMS5003 protocol and to extract the values. Nevertheless we provide a library, which makes it extremely simple to get at the results. Here is how it works:
 
