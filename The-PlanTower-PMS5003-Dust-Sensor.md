@@ -97,7 +97,7 @@ We see that in 4 bits be can have 16 combinations and for this reason computer s
 This means that the carry over does not happen at the number 9 but at the number 0xf = 15.
 Let's do a quick calculation: What is 0x18 + 0x18? 
 
-Since 8 + 8 = 16 and we have the carry over at 15 we get 0x08 + 0x08 = 0x10 and therefore 0x18 + 0x18 = 0x30. Fortunately there are a number of calculator which can calculate in number base 8 and 16.
+Since 8 + 8 = 16 and we have the carry over at 15 we get 0x08 + 0x08 = 0x10 and therefore 0x18 + 0x18 = 0x30. Fortunately there are a number of calculators which can calculate in number base 8 and 16.
 
 ![Hex Calculator](images/hexcalc.png)
 
