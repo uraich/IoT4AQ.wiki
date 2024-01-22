@@ -100,6 +100,7 @@ Let's do a quick calculation: What is 0x18 + 0x18?
 Since 8 + 8 = 16 and we have the carry over at 15 we get 0x08 + 0x08 = 0x10 and therefore 0x18 + 0x18 = 0x30. Fortunately there are a number of calculator which can calculate in number base 8 and 16.
 
 ![Hex Calculator](images/hexcalc.png)
+
 C++ has operators that allow bit-wise logical operations 
 ## The library
 It is not particularly difficult to read the PMS5003 protocol and to extract the values. Nevertheless we provide a library, which makes it extremely simple to get at the results. Here is how it works:
