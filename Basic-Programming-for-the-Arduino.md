@@ -188,12 +188,13 @@ Now we can calculate and print the value of y for 50 different values of x:
         }
     delay(10000); // wait 10s before doing it again 
     }
-Nicer than just seeing the number fly by on the serial monitor, is plotting them. You can do that through the second top button on the Arduino SDK, the one that is shown with the symbol of an electronic signal.
+Nicer than just seeing the number fly by on the serial monitor, is plotting them. You can do that through the second top right button on the Arduino SDK, the one that is shown with the symbol of an electronic signal.
 
 
 ![The line plotting program](images/line.png)
 
 ## Arrays, Character Strings and Pointers
+### Arrays
 If you have a number of values of the same type, then you can assembles these into arrays.
 
     int my_array[10]; // defines an array of 10 integer values.
@@ -207,4 +208,27 @@ Now we could fill our array with:
 Of course we can also recuperate the values from the array with
 
     a = my_array[7]; // getting the 8th value from the array (remember, we start counting from zero!)
+### Character Strings
+In C, strings are implemented as character arrays. Characters are coded in bytes (8 bit values) and a C string is an array of characters terminated by a zero byte. There is a series of functions in the C library that allow to 
+* determine the length of a string (excluding the terminating zero: strlen(charString)
+* copy a string: strcpy(destination, source)
+* copy a string but not more than n characters: strncpy(destination,source,n)
+* compare strings: strcmp(str1,str2)
 
+### Pointers
+Pointers are a concept that is usually very difficult to grasp be programming beginners. A pointer is indicate by a "*" before the name of the variable. In this case the variable does not contain the value and it contains the address (position in memory) where to find the value.
+When you want to access the variable itself then you use the de-referencing operator "*".
+
+Example:
+    char hello[] = "Hello World");
+    char *helloPtr;    // declaration of the pointer variable (it is not initialized yet)
+    char c; 
+    helloPtr = hello;  // helloPtr now contains the memory address of the first character of the hello[] string
+                       // c will now have the value 'H'
+    c = *helloPtr;     // get the character that is pointed to by helloPtr and put it into the variable c
+    Serial.print(c);
+    // if you now increment the pointer, it will point to the next element in the character array, which is 'e'
+    helloPtr++;        // The pointer is incremented, the string that it points to is not modified
+    *helloPtr = 'a';   // We modify the memory location where helloPtr points to. This means the 'e' is replaced by 'a'
+
+    
