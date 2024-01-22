@@ -22,7 +22,7 @@ The connections are made as follows:
 ## Reading the PMS5003 sensor
 To fully understand the functioning of the PMS5003 sensor you must read the [PMS5003 data sheet](https://www.digikey.jp/htmldatasheets/production/2903006/0/0/1/pms5003-series-manual.html)
 
-The PMS5003 dust sensor sends a message of 32 bytes over its serial line which represent 16 data words of 16 bits each. The high order byte is always sent first.
+The PMS5003 dust sensor sends a message of 32 bytes over its serial line which represent 16 data words of 16 bits each. The high order byte is always sent first. It does this approximately once every second.
 The table below shows the meaning of each data word:
 |Byte numbers       | value                    | meaning                                       |
 |:-----------------:| :-----------------------:| :--------------------------------------------:|
@@ -43,3 +43,35 @@ The table below shows the meaning of each data word:
 | 26..27            |                          | number of particle beyond 10  um in 1L volume | 
 | 28..29            |                          | reserved                                      |
 | 30..31            |                          | checksum                                      |  
+
+## The library
+It is not particularly difficult to read the PMS5003 protocol and to extract the values. Nevertheless we provide a library, which makes it extremely simple to get at the results. Here is how it works:
+
+The Serial driver in the Arduino SDK provides a function _Serial.available()_ which returns true if new data are available. We wait until this function returns true. Then we read a data byte and we check if it corresponds of the letter 'B', the first letter in the header. If not, we wait for the next byte. Once 'B' has been received we do the same for the letter 'M'.
+Once the two letters of the header have been received, we know that a valid protocol message is about to arrive and we save all the following 30 bytes into an array of raw data.
+From the raw data we can easily extract the data word of valid PMS5003 values:
+    int result;
+    for (int i=2;i<32,i++) {
+        result = (rawData[i] << 8) | rawData[i+1]; // the library uses pointers to accomplish this
+                                                   // but the principle is the same
+    }
+The result words are saved in a data structure, which maps to the protocol layout:
+    typedef struct pms5003Data {
+        char header[2];
+        uint16_t framelength;
+        uint16_t pm1_0;       // data 1
+        uint16_t pm2_5;
+        uint16_t pm10;
+        uint16_t pm1_0_atm;   // data 4
+        uint16_t pm2_5_atm;
+        uint16_t pm10_atm;
+        uint16_t nb_0_3;      // data 7
+        uint16_t nb_0_5;
+        uint16_t nb_1;;
+        uint16_t nb_2_5;
+        uint16_t nb_5;
+        uint16_t nb_10;       // data 12
+        uint16_t reserved;
+        uint16_t checksum;
+    };
+
