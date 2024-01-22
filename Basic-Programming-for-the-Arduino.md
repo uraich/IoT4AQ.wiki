@@ -220,6 +220,7 @@ Pointers are a concept that is usually very difficult to grasp be programming be
 When you want to access the variable itself then you use the de-referencing operator "*".
 
 Example:
+
     char hello[] = "Hello World");
     char *helloPtr;    // declaration of the pointer variable (it is not initialized yet)
     char c; 
@@ -232,6 +233,7 @@ Example:
     *helloPtr = 'a';   // We modify the memory location where helloPtr points to. This means the 'e' is replaced by 'a'
 
 We can also easily use the pointer to traverse all the character array, print all the characters and stop, when the terminating zero is found:
+
     char *hello = "Hello World!";  // This time we define a pointer to a constant character array
                                    // We could also define it as we did before
     char *helloPtr = hello;        // hello and helloPtr now point to the same memory location
