@@ -72,7 +72,7 @@ We can also define a pointer to this data structure:
     structPtr -> b = 5;
 
 ### A word on data encoding
-As we said in the chapter on CPUs, computers only understand digital data. Memory locations can be 32 or even 64 bits wide, but access to single bytes is usually possible. A single byte stores 8 bits of data.
+As we said in the chapter on CPUs, computers only understand digital data, which is nothing but bit combinations. Memory locations can be 32 or even 64 bits wide, but access to single bytes is usually possible. A single byte stores 8 bits of data.
 Let's have a look a 4 bits only. How many combinations of zeros and ones can we construct from 4 bits?
 | bit combination | decimal value | hexadecimal value |
 |:---------------:|:-------------:|:-----------------:|
