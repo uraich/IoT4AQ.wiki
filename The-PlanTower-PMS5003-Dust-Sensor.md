@@ -107,6 +107,7 @@ C++ has operators that allow bit-wise logical operations, namely
 * "&" : logical and
 * "<<": shift left
 * ">>": shift right.
+
 If we have 2 bytes with the values 0x37 and the value 0x82. What will be result of 
     uint8_t a = 0x37;   //uint8_t is a data type the stands for unsigned integer of 8 bits.
     uint8_t b = 0x82;
