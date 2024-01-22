@@ -50,6 +50,7 @@ It is not particularly difficult to read the PMS5003 protocol and to extract the
 The Serial driver in the Arduino SDK provides a function _Serial.available()_ which returns true if new data are available. We wait until this function returns true. Then we read a data byte and we check if it corresponds of the letter 'B', the first letter in the header. If not, we wait for the next byte. Once 'B' has been received we do the same for the letter 'M'.
 Once the two letters of the header have been received, we know that a valid protocol message is about to arrive and we save all the following 30 bytes into an array of raw data.
 From the raw data we can easily extract the data word of valid PMS5003 values:
+
     int result;
     for (int i=2;i<32,i++) {
         result = (rawData[i] << 8) | rawData[i+1]; // the library uses pointers to accomplish this
