@@ -93,6 +93,7 @@ Let's have a look a 4 bits only. How many combinations of zeros and ones can we 
 |1101             | 13            | 0x0d              |
 |1110             | 14            | 0x0e              |
 |1111             | 15            | 0x0f              |
+
 We see that in 4 bits be can have 16 combinations and for this reason computer scientists often do not calculate in base 10 (as we usually do) but in base 16, the hexadecimal number system indicated by the "0x" in front of the number.
 This means that the carry over does not happen at the number 9 but at the number 0xf = 15.
 Let's do a quick calculation: What is 0x18 + 0x18? 
