@@ -242,3 +242,4 @@ We can also easily use the pointer to traverse all the character array, print al
                                    // it now points to the next character
                                    // the while loop stops when the terminating zero is seen
   
+You can do the same thing with other data types like integers of floats. In this case the pointer is always incremented to point to the next element. While for characters we increment by one memory location, in case of integers, which use 4 bytes instead on 1 used by characters, we increment by 4.
