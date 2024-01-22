@@ -155,3 +155,37 @@ The result words are saved in a data structure, which maps to the protocol layou
         uint16_t checksum;
     };
 
+All there is left to do is the calculation of the checksum and this is pretty simple. We must add all entries in the raw data structure except of the reserved bytes and the checksum itself. Then we compare the result with the checksum entry of the pms5003Data structure.
+Here are the methods (functions) of the PMS5003 class:
+    uint8_t      *readRaw();
+    void         printRaw(uint8_t *);
+    void         printMsg(pms5003Data *);
+    pms5003Data  *evaluate(uint8_t *);
+    int          calcChecksum(uint8_t *);
+    int          readChecksum(uint8_t *);
+    bool         verifyChecksum(uint8_t *);
+    pms5003Data  readMeas();
+
+readRaw() reads the PMS5003 protocol and returns a pointer to the 32 byte values
+printRaw() takes a pointer to the raw data and prints the inn hex
+evaluate() takes a pointer to the raw data and returns a pointer to a filled pms5003Data structure
+calcChecksum() takes a pointer to the raw data and calculates the checksum
+readChecksum() reads the checksum from the pms5003Data structure
+verifyChecksum returns true if the calculated and the read checksums match
+readMeas() reads the raw data, verifies the checksum, extracts the data and returns a filled pms5003Data structure
+
+The easiest way to get at the data is therefore 
+
+    #include <PMS5003.h>
+    pms5003 = PMS5003();
+    void setup() {
+        if (!setup)
+            delay(10);
+    }
+
+    void loop() {
+        pms5003Data results;
+        Serial.print("pm 2.5 concentration: ");
+        Serial.println(results.pm2_5);
+    }
+
