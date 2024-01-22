@@ -45,7 +45,7 @@ The table below shows the meaning of each data word:
 | 30..31            |                          | checksum                                      |  
 
 ## A bit more on C++ programming
-C++ does not only use arrays as composite data types but also structure. In a structure, each element has a name:
+C++ does not only use arrays as composite data types but also structures. In a structure, each element has a name:
 
     struct mystruc {
         int a;
@@ -56,7 +56,7 @@ To declare a variable of this datatype we would write
     struct mystruct s;
     s.a = 7;
     s.b = 5;
-If we define this data structure as a new data type, the access becomes easier:
+If we define this data structure as a new data type, access becomes easier:
 
     typedef struct mystruc {
         int a;
