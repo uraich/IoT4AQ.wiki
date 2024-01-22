@@ -18,3 +18,28 @@ The connections are made as follows:
 | Pin 5             | Tx                       | GPIO 16               |
 | Pin 6             | Reset                    | not used              |
 | Pin 7             | NC (not connected)       |                       |
+
+## Reading the PMS5003 sensor
+To fully understand the functioning of the PMS5003 sensor you must read the [PMS5003 data sheet](https://www.digikey.jp/htmldatasheets/production/2903006/0/0/1/pms5003-series-manual.html)
+
+The PMS5003 dust sensor sends a message of 32 bytes over its serial line which represent 16 data words of 16 bits each. The high order byte is always sent first.
+The table below shows the meaning of each data word:
+|Byte numbers       | value                    | meaning                                       |
+|:-----------------:| :-----------------------:| :--------------------------------------------:|
+| 0                 | Header, character 'B'    | used to synchronize                           |
+| 1                 | Header, character 'M'    | the message                                   |
+| 2..3              | 2*12+2 = 26              | frame length (data + check bytes)             |
+| 4..5              |                          | pm1.0 concentration [ug/m3]                   |
+| 6..7              |                          | pm2.5 concentration [ug/m3]                   |
+| 8..9              |                          | pm10  concentration [ug/m3]                   |
+| 10..11            |                          | pm1.0 under atmospheric pressure              |
+| 12..13            |                          | pm2.5 under atmospheric pressure              |
+| 14..15            |                          | pm10  under atmospheric pressure              | 
+| 16..17            |                          | number of particle beyond 0.3 um in 1L volume | 
+| 18..19            |                          | number of particle beyond 0.5 um in 1L volume | 
+| 20..21            |                          | number of particle beyond 1.0 um in 1L volume | 
+| 22..23            |                          | number of particle beyond 2.5 um in 1L volume | 
+| 24..25            |                          | number of particle beyond 5.0 um in 1L volume | 
+| 26..27            |                          | number of particle beyond 10  um in 1L volume | 
+| 28..29            |                          | reserved                                      |
+| 30..31            |                          | checksum                                      |  
