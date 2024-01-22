@@ -243,3 +243,12 @@ We can also easily use the pointer to traverse all the character array, print al
                                    // the while loop stops when the terminating zero is seen
   
 You can do the same thing with other data types like integers of floats. In this case the pointer is always incremented to point to the next element. While for characters we increment by one memory location, in case of integers, which use 4 bytes instead on 1 used by characters, we increment by 4.
+
+Question: What will be the result of the following code?
+
+    char *h1 = "Hello World!";
+    char *h2 = "Hello World!";
+    if (h1 == h2)
+        Serial.println("The strings are equal");
+    else
+        Serial.println("The strings are not equal);
