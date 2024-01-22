@@ -71,8 +71,7 @@ We can also define a pointer to this data structure:
     structPtr -> a = 7;
     structPtr -> b = 5;
 
-### Bit-wise logical operations
-#### A word on data encoding
+### A word on data encoding
 As we said in the chapter on CPUs, computers only understand digital data. Memory locations can be 32 or even 64 bits wide, but access to single bytes is usually possible. A single byte stores 8 bits of data.
 Let's have a look a 4 bits only. How many combinations of zeros and ones can we construct from 4 bits?
 | bit combination | decimal value | hexadecimal value |
@@ -98,7 +97,8 @@ We see that in 4 bits be can have 16 combinations and for this reason computer s
 This means that the carry over does not happen at the number 9 but at the number 0xf = 15.
 Let's do a quick calculation: What is 0x18 + 0x18? 
 
-Since 8 + 8 = 18 and we have the carry over at 15 we get 0x30. Fortunately there are a number of calculator which can calculate in number base 8 and 16.
+Since 8 + 8 = 16 and we have the carry over at 15 we get 0x08 + 0x08 = 0x10 and therefore 0x18 + 0x18 = 0x30. Fortunately there are a number of calculator which can calculate in number base 8 and 16.
+
 C++ has operators that allow bit-wise logical operations 
 ## The library
 It is not particularly difficult to read the PMS5003 protocol and to extract the values. Nevertheless we provide a library, which makes it extremely simple to get at the results. Here is how it works:
