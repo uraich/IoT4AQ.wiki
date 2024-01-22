@@ -231,4 +231,12 @@ Example:
     helloPtr++;        // The pointer is incremented, the string that it points to is not modified
     *helloPtr = 'a';   // We modify the memory location where helloPtr points to. This means the 'e' is replaced by 'a'
 
-    
+We can also easily use the pointer to traverse all the character array, print all the characters and stop, when the terminating zero is found:
+    char *hello = "Hello World!";  // This time we define a pointer to a constant character array
+                                   // We could also define it as we did before
+    char *helloPtr = hello;        // hello and helloPtr now point to the same memory location
+    while (*helloPtr != 0) 
+        Serial.print(*helloPtr++); // print the character that helloPtr points to and increment the pointer afterwards
+                                   // it now points to the next character
+                                   // the while loop stops when the terminating zero is seen
+  
