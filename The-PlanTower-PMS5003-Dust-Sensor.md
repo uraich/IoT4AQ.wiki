@@ -123,7 +123,7 @@ If we shift the 0x37 by one bit:#
 then we will get 0011 0111 -> 0110 1110 = 0x6e, which corresponds to a multiplication by 2 (check with your calculator)
 
 ## The library
-It is not particularly difficult to read the PMS5003 protocol and to extract the values. Nevertheless we provide a library, which makes it extremely simple to get at the results. Here is how it works:
+It is not particularly difficult to read the PMS5003 protocol and to extract the values. Nevertheless we provide a library, which makes it even simpler. Here is how it works:
 
 The Serial driver in the Arduino SDK provides a function _Serial.available()_ which returns true if new data are available. We wait until this function returns true. Then we read a data byte and we check if it corresponds of the letter 'B', the first letter in the header. If not, we wait for the next byte. Once 'B' has been received we do the same for the letter 'M'.
 Once the two letters of the header have been received, we know that a valid protocol message is about to arrive and we save all the following 30 bytes into an array of raw data.
