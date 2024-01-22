@@ -72,6 +72,7 @@ which makes no sense when interpreted as a mathematical equation. In C++ the sta
 Therefore the value of variable a will be 12 after execution of the statement. Adding a constant value to a variable is very common and C++ provides an abbreviation:
 
     a += 5;
+
 The same is true for subtraction, multiplication ...
 
 Even more common is incrementing or decrementing a value (by 1) which can be written
