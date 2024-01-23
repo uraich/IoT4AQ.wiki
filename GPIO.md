@@ -58,7 +58,7 @@ Since this is very common, the ESP32 incorporates pullup resistors that can be c
                                         // if you want to program the line as input but without the pull-up use 
                                         // pinMode(PUSH_BUTTON, INPUT);
 
-This code of course goes into setup() again, because it is executed only once. In loop you may find something like this:
+This code of course goes into setup() again, because it is executed only once. In loop() you may find something like this:
 
     void loop() {
         for (int i=0;i<100;i++) {
