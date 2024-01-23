@@ -34,6 +34,7 @@ The checksum is calculated adding the data values: 73 + 21 + 2 = 96
 The above explication is given, simply to show you, what the DHT11 library must do. The library makes our life a lot easier. It is implemented as a C++ class with the following methods:
 * readTemperature()
 * readHumidity()
+The data sheet states that you must wait for 1s before issuing the next measurement command. Since readTemperature() and readHumidity() each start a measurement cycle you wait for 1s between the two calls.
 If the class does not see data coming in it will generate an error and return DHT11::ERROR_TIMEOUT instead of valid data. If there is a checksum error it returns DHT11:ERROR_CHECKSUM
 If you want a human readable text explaining the error you can call:
 * DHT11::getErrorString(error_code)
