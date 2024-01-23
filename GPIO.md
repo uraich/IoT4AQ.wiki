@@ -48,3 +48,22 @@ On the Arduino PWM is accessed by
 A push button switch is usually connected as follows:
 
 ![push button circuit](images/pb_circuit.png)
+
+Since this is very common, the ESP32 incorporates pullup resistors that can be connected to the push button by program.
+
+    #define PUSH_BUTTON 0 // this is a pre-processor instruction defining the constant PUSH_BUTTON
+                          // everywhere where PUSH_BUTTON appears in the source code, it will be replaced by 0
+                          // this makes your program more readable since PUSH_BUTTON explains better what you are doing than "0"
+    pinMode(PUSH_BUTTON, INPUT_PULLUP); // The GPIO line 0 (PUSH_BUTTON) will be an input and a pullup resistor will be attached
+
+This code of course goes into setup() again, because it is executed only once. In loop you may find something like this:
+
+    void loop() {
+        for (int i=0;i<100;i++) {
+            Serial.print(digitalRead(PUSH_BUTTON)); // reads the push button every 100 ms and print its state
+        }
+        Serial.println();                           // go to the next line
+    }
+
+ 
+   
