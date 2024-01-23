@@ -9,3 +9,5 @@ There are two devices, controlled by GPIO lines, which are already installed on 
 An LED is connected to the CPU like this:
 
 ![LED circuit](images/led_circuit.png)
+
+V+ is connected to the GPIO line, which is programmed as an output (the CPU defines the state on the line). When The CPU write a logic one to the line, 3.3V will appear at V+. This means that a current is flowing through the LED and it lights up. If the CPU write a logic zero, then the V+ lead is set to GND level and the LED is switched off.
