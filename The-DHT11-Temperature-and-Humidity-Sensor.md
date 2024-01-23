@@ -29,7 +29,7 @@ You can figure out the results manually:
 | decimal temperature  | 0000 0010 |           | 2             |
 | checksum             | 0110 0000 | 0x60      | 96            |
 
-The checksum is calculated adding the data values: 73 + 21 + 2 = 96
+The checksum is calculated adding the data values: 73 + 21 + 2 = 96 and we measure a relative humidity of 73% and a temperature of 21.2 °C.
 ## The library
 The above explication is given, simply to show you, what the DHT11 library must do. The library makes our life a lot easier. It is implemented as a C++ class with the following methods:
 * readTemperature()
