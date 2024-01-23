@@ -44,3 +44,7 @@ On the Arduino PWM is accessed by
 
     analogWrite(LED_BUILTIN, duty); // duty can run from zero to 255
 
+## Reading a switch
+A push button switch is usually connected as follows:
+
+![push button circuit](images/pb_circuit.png)
