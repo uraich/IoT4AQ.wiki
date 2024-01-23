@@ -11,6 +11,8 @@ The DHT11 uses Vcc and GND and a single GPIO data line. We use GPIO 15 for this 
 
 ![DHT11 protocol](images/dht11_prot.png)
 
+The first pulse indicates that the data are going to follow. After that we get:
+
 First the DHT11 data line is programmed as output and the CPU pulls down the line for 18 ms to start a measurement. Then CPU sets the data line in released (pulled high) for 20-40 us. After that the data line is programmed to be input and the response from the DHT11 is observed. The DHT11 pulls down the line for 80 us and then up for another 80 us, indicating the the measurement data are going to follow.
 
 After that the data line is pulled low again for 50 us after which a high pulse of 26-28 us indicates a logic zero bit, while a high pulse of 70 us indicates a logic 1 bit.
@@ -18,3 +20,16 @@ After that the data line is pulled low again for 50 us after which a high pulse 
 
 To demonstrate this, we provide a program that starts the measurement and then reads the data line every 4 us. When we plot the data, this is what we see:
 ![Measured DHT11 protocol](images/dht11_protocol.png) 
+
+| Byte meaning         | data      | hex value | decimal value |
+|:--------------------:|:---------:|:---------:|:-------------:|
+| integral humidity    | 0100 1001 | 0x49      | 73            |
+| decimal humidity     | 0000 0000 | 0x00      | 0             |
+| integral temperature | 0001 0101 | 0x15      | 21            |
+| decimal temperature  | 0000 0010 |           | 2             |
+| checksum             | 0110 0000 | 0x60      | 96            |
+
+The checksum is calculated be simply adding the data values: 73 + 21 + 2 = 96
+## The library
+The above explication is given, simply to show you what the DHT11 library must do.
+
