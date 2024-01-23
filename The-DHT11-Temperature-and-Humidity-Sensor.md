@@ -3,3 +3,5 @@ The DHT11 is a temperature and humidity sensor using a single GPIO pin. It inclu
 
 To understand how precisely the DHT11 works you will have to read the [DHT11 data sheet](https://www.mouser.com/datasheet/2/758/DHT11-Technical-Data-Sheet-Translated-Version-1143054.pdf).
 Here is a photo of the DHT11 mounted on a small **P**rinted **C**ircuit **B**oard (PCB)
+
+![DHT11 temperature and humidity sensor](images/dht11.png)
