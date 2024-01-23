@@ -11,15 +11,15 @@ The DHT11 uses Vcc and GND and a single GPIO data line. We use GPIO 15 for this 
 
 ![DHT11 protocol](images/dht11_prot.png)
 
-The first pulse indicates that the data are going to follow. After that we get:
+First the DHT11 data line is programmed as output and the CPU pulls down the line for 18 ms to start a measurement. Then CPU releases the data line (pulls it high) for 20-40 us. After that, the data line is programmed to be input and the response from the DHT11 is observed. The DHT11 pulls down the line for 80 us and then up for another 80 us, indicating that the measurement data are going to follow.
 
-First the DHT11 data line is programmed as output and the CPU pulls down the line for 18 ms to start a measurement. Then CPU sets the data line in released (pulled high) for 20-40 us. After that the data line is programmed to be input and the response from the DHT11 is observed. The DHT11 pulls down the line for 80 us and then up for another 80 us, indicating the the measurement data are going to follow.
-
-After that the data line is pulled low again for 50 us after which a high pulse of 26-28 us indicates a logic zero bit, while a high pulse of 70 us indicates a logic 1 bit.
+During data transfer the data line is pulled low for 50 us, after which a high pulse of 26-28 us indicates a logic zero bit, while a high pulse of 70 us indicates a logic 1 bit.
 5*8 (2 bytes humidity, 2 bytes temperature and 1 byte checksum) of such pulses make up the complete data of the protocol.
 
 To demonstrate this, we provide a program that starts the measurement and then reads the data line every 4 us. When we plot the data, this is what we see:
 ![Measured DHT11 protocol](images/dht11_protocol.png) 
+
+You can figure out the results manually:
 
 | Byte meaning         | data      | hex value | decimal value |
 |:--------------------:|:---------:|:---------:|:-------------:|
