@@ -49,7 +49,7 @@ A push button switch is usually connected as follows:
 
 ![push button circuit](images/pb_circuit.png)
 
-Since this is very common, the ESP32 incorporates pullup resistors that can be connected to the push button by program.
+Since this is very common, the ESP32 incorporates pullup resistors that can be connected to the GPIO lines by program.
 
     #define PUSH_BUTTON 0 // this is a pre-processor instruction defining the constant PUSH_BUTTON
                           // everywhere where PUSH_BUTTON appears in the source code, it will be replaced by 0
