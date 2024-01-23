@@ -39,3 +39,7 @@ You may think that changing the light intensity on the LED is not possible. Afte
 Instead of sending a constant level to the GPIO pin you can send a frequency. Usually people use a 1 kHz signal. This signal can have a duty cycle (amount of time the signal is high with respect to the time the signal is low) which determines the amount of average current flowing through the LED. The human eye can only see a frequency of ~ 25 Hz and it will therefore not see the switching on and off of the LED but only see the average light intensity. This principle is called **P**ulse **W**idth **M**odulation (PWM). At its extremes, the duty cycle can be zero % in which case the LED is off or 100% in which case the LED is permanently supplied with 3.3V and the light intensity is at its maximum.
 
 ![PWM](images/pwm.png)
+
+On the Arduino PWM is accessed by
+    analogWrite(LED_BUILTIN, duty); // duty can run from zero to 255
+
