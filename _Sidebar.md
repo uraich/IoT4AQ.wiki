@@ -1,7 +1,7 @@
 # The IoT4AQ Workshop Manual
 * [Introduction] [home]
 * [The Micro-controller CPU card] [cpu]
-* [Basic Arduino Programming[ [basic]
+* [Basic Arduino Programming] [basic]
 * [GPIO] [gpio]
 * [The PlanTower PMS5003 dust sensor] [pms5003]
 
