@@ -41,5 +41,6 @@ Instead of sending a constant level to the GPIO pin you can send a frequency. Us
 ![PWM](images/pwm.png)
 
 On the Arduino PWM is accessed by
+
     analogWrite(LED_BUILTIN, duty); // duty can run from zero to 255
 
