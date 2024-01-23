@@ -7,4 +7,14 @@ Here is a photo of the DHT11 mounted on a small **P**rinted **C**ircuit **B**oar
 ![DHT11 temperature and humidity sensor](images/dht11.png)
 
 ## The DHT11 serial protocol
-The DHT11 uses Vcc and GND and a single GPIO data line. We use GPIO 15 for this purpose.
+The DHT11 uses Vcc and GND and a single GPIO data line. We use GPIO 15 for this purpose. The image below is from the DHT11 data sheet and shows the global layout off its protocol:
+
+![DHT11 protocol](images/dht11_prot.png)
+
+First the DHT11 data line is programmed as output and the CPU pulls down the line for 18 ms to start a measurement. Then CPU sets the data line in released (pulled high) for 20-40 us. After that the data line is programmed to be input and the response from the DHT11 is observed. The DHT11 pulls down the line for 80 us and then up for another 80 us, indicating the the measurement data are going to follow.
+
+After that the data line is pulled low again for 50 us after which a high pulse of 26-28 us indicates a logic zero bit, while a high pulse of 70 us indicates a logic 1 bit.
+5*8 (2 bytes humidity, 2 bytes temperature and 1 byte checksum) of such pulses make up the complete data of the protocol.
+
+To demonstrate this, we provide a program that starts the measurement and then reads the data line every 4 us. When we plot the data, this is what we see:
+![Measured DHT11 protocol](images/dht11_protocol.png) 
