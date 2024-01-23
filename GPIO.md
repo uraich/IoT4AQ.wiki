@@ -12,3 +12,23 @@ An LED is connected to the CPU like this:
 
 V+ is connected to the GPIO line, which is programmed as an output (the CPU defines the voltage level on the line). When the CPU writes a logic one to the line, 3.3V will appear at V+. This means that a current is flowing through the resistor and the LED and it lights up. If the CPU writes a logic zero, then the V+ lead is set to GND level and the LED is switched off.
 
+## Programming the LED
+As we said, on the ESP32-DevKitC-32 ESPWROOM, which we use in our kit, the GPIO line 2 is connected to the user LED and must be programmed to be output. In fact almost all ESP32 CPU cards have a user programmable LED, which allows to quickly check if the CPU card works fine. However, different manufacturers connect this user LED to different GPIO lines. The Arduino defines a constant _LED_BUILTIN_ which corresponds to the GPIO number to which the user LED is connected on the CPU card selected in the Arduino SDK.
+Programming the GPIO line then reads:
+
+    pinMode(LED_BUILTIN,OUTPUT);
+This statement goes into the setup() function as it is executed only once.
+
+Then we can set the line _HIGH_ to put 3.3V onto it and switch on the LED:
+
+    digitalWrite(LED_BUILTIN,HIGH);
+
+Wait for 500 ms:
+
+    delay(500);
+
+and switch it off again.
+
+    digitalWrite(LED_BUILTIN,LOW);
+    delay(500);
+These statements go into the loop() function and are repeated eternally,
