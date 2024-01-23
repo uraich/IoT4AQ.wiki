@@ -1,0 +1,2 @@
+## Introduction
+The most common interface to the outside world are **G**eneral **P**urpose **I**nput **O**utput (GPIO) lines. These provide digital signal, which can either be driven by external hardware, in which case the CPU reads the signals, or it can be driven by the CPU in, in which case it is used to control eternal devices.
