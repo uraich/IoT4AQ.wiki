@@ -29,7 +29,13 @@ To demonstrate this, we provide a program that starts the measurement and then r
 | decimal temperature  | 0000 0010 |           | 2             |
 | checksum             | 0110 0000 | 0x60      | 96            |
 
-The checksum is calculated be simply adding the data values: 73 + 21 + 2 = 96
+The checksum is calculated adding the data values: 73 + 21 + 2 = 96
 ## The library
-The above explication is given, simply to show you what the DHT11 library must do.
+The above explication is given, simply to show you what the DHT11 library must do. The library makes our life a lot easier. It is implemented as a C++ class with the following methods:
+* readTemperature()
+* readHumidity()
+If the class does not see data coming in it will generate an error and return DHT11::ERROR_TIMEOUT instead of valid data. If there is a checksum error it returns DHT11:ERROR_CHECKSUM
+If you want a human readable text explaining the error you can call:
+* DHT11::getErrorString(error_code)
+
 
