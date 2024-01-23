@@ -2,7 +2,7 @@
 * [Introduction] [home]
 * [The Micro-controller CPU card] [cpu]
 * [Basic Arduino Programming] [basic]
-* [GPIO] [gpio]
+* [GPIO lines] [gpio]
 * [The PlanTower PMS5003 dust sensor] [pms5003]
 
 [home]: https://github.com/uraich/IoT4AQ/wiki
