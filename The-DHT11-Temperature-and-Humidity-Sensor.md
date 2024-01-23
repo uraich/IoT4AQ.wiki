@@ -7,4 +7,4 @@ Here is a photo of the DHT11 mounted on a small **P**rinted **C**ircuit **B**oar
 ![DHT11 temperature and humidity sensor](images/dht11.png)
 
 ## The DHT11 serial protocol
-The DHT11 uses a single GPIO data line. We use GPIO 15 for this purpose.
+The DHT11 uses Vcc and GND and a single GPIO data line. We use GPIO 15 for this purpose.
