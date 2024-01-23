@@ -5,3 +5,6 @@ To understand how precisely the DHT11 works you will have to read the [DHT11 dat
 Here is a photo of the DHT11 mounted on a small **P**rinted **C**ircuit **B**oard (PCB)
 
 ![DHT11 temperature and humidity sensor](images/dht11.png)
+
+## The DHT11 serial protocol
+The DHT11 uses a single GPIO data line.
