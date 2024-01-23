@@ -4,9 +4,11 @@
 * [Basic Arduino Programming] [basic]
 * [GPIO lines] [gpio]
 * [The PlanTower PMS5003 dust sensor] [pms5003]
+* [The DHT11 Temperature and Humidity Sensor] [dht11]
 
 [home]: https://github.com/uraich/IoT4AQ/wiki
 [cpu]: https://github.com/uraich/IoT4AQ/wiki/The-Micro%E2%80%90Controller-CPU-card
 [basic]: https://github.com/uraich/IoT4AQ/wiki/Basic-Programming-for-the-Arduino
 [gpio]: https://github.com/uraich/IoT4AQ/wiki/GPIO
 [pms5003]: https://github.com/uraich/IoT4AQ/wiki/The-PlanTower-PMS5003-Dust-Sensor
+[dht11]: https://github.com/uraich/IoT4AQ/wiki/The-DHT11-Temperature-and-Humidity-Sensor
