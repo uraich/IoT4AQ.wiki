@@ -54,7 +54,9 @@ Since this is very common, the ESP32 incorporates pullup resistors that can be c
     #define PUSH_BUTTON 0 // this is a pre-processor instruction defining the constant PUSH_BUTTON
                           // everywhere where PUSH_BUTTON appears in the source code, it will be replaced by 0
                           // this makes your program more readable since PUSH_BUTTON explains better what you are doing than "0"
-    pinMode(PUSH_BUTTON, INPUT_PULLUP); // The GPIO line 0 (PUSH_BUTTON) will be an input and a pullup resistor will be attached
+    pinMode(PUSH_BUTTON, INPUT_PULLUP); // The GPIO line 0 (PUSH_BUTTON) will be an input and a pull-up resistor will be attached
+                                        // if you want to program the line as input but without the pull-up use 
+                                        // pinMode(PUSH_BUTTON, INPUT);
 
 This code of course goes into setup() again, because it is executed only once. In loop you may find something like this:
 
