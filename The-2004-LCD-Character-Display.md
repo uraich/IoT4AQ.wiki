@@ -35,6 +35,7 @@ In a typical program we must
 * clear the display
 * set the cursor
 * print text
+
 The program looks somehow like this:  
 
     #include <LiquidCrystal.h>
