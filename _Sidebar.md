@@ -15,4 +15,4 @@
 [pms5003]: https://github.com/uraich/IoT4AQ/wiki/The-PlanTower-PMS5003-Dust-Sensor
 [dht11]: https://github.com/uraich/IoT4AQ/wiki/The-DHT11-Temperature-and-Humidity-Sensor
 [i2c]: https://github.com/uraich/IoT4AQ/wiki/The-I2C-Bus
-[hd44780] https://github.com/uraich/IoT4AQ/wiki/The-2004-LCD-Character-Display
+[hd44780]: https://github.com/uraich/IoT4AQ/wiki/The-2004-LCD-Character-Display
