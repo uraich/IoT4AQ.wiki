@@ -36,6 +36,7 @@ In a typical program we must
 * set the cursor
 * print text
 
+
     #include <LiquidCrystal.h>
     LiquidCrystal_I2C lcd =(0x27,20,4); // The PCF8574 has the I2C address 0x27, it has 20 character per row and 4 rows
                                         // These two lines go before setup()
