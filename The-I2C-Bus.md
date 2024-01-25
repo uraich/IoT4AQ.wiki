@@ -11,4 +11,4 @@ I2C uses 4 connections:
 * SCL: a clock line
 * SDA: a data line
 The diagram below shows a data transfer on the I2C bus:
-
+![I2C protocol diagram](images/I2C_Basic_Address_and_Data_Frames.png)
