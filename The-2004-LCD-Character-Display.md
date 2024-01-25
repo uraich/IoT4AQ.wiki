@@ -32,7 +32,7 @@ This library has been written for use with the HD44780 and PCF8574 combination a
 and quite a few more. 
 
 In a typical program we must
-* include the LiquidCrystal_I2C include file
+* include the LiquidCrystal_I2C.h file
 * create a LiquidCrystal_i2C object
 * initialize it
 * switch on the backlight
