@@ -6,7 +6,7 @@
 * [The PlanTower PMS5003 dust sensor] [pms5003]
 * [The DHT11 Temperature and Humidity Sensor] [dht11]
 * [The I2C bus] [i2c]
-* [The Hitachi HD44780 Display Controller] [hd4470]
+* [The Hitachi HD44780 Display Controller] [hd44780]
 
 [home]: https://github.com/uraich/IoT4AQ/wiki
 [cpu]: https://github.com/uraich/IoT4AQ/wiki/The-Micro%E2%80%90Controller-CPU-card
