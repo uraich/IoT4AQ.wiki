@@ -23,7 +23,7 @@ The circuit diagram below shows the connections made by this board.
 If you want to understand all the details, be ready for a bit of study: The HD44780 data sheet has 60 pages and the PCF8574 another 24.
 
 ## The LiquidCrystal_I2C library
-This library has been writen for use of the HD44780 in conjunction with the PCF8574 and contains a large number of functions used to drive the display. It allows us to 
+This library has been written for use with the HD44780 and PCF8574 combination and contains a large number of functions, used to drive the display. It allows us to 
 * Write text to the display
 * Clear the display
 * switch the cursor on or off and to make it blink or not
