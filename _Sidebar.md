@@ -7,9 +7,9 @@
 * [The DHT11 Temperature and Humidity Sensor] [dht11]
 * [The I2C bus] [i2c]
 * [The Hitachi HD44780 Display Controller] [hd44780]
-* [The DS1307 Real Time Clock] [rtc]
 * [Writing data to the SD card] [sd_card]
 * [The WiFi network interface] [wifi]
+* [The DS1307 Real Time Clock] [rtc]
 * [The ThingSpeak Server] [thingspeak]
 
 [home]: https://github.com/uraich/IoT4AQ/wiki
