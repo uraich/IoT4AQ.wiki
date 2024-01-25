@@ -62,3 +62,4 @@ In case of custom characters we have to define the individual pixels in an array
                                                         // xxx0x  : 0x1b
                                                         // 00000  : 0x00
 
+![cross](images/cross.png)
