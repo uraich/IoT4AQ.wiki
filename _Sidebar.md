@@ -10,7 +10,7 @@
 * [The DS1307 Real Time Clock] [rtc]
 * [Writing data to the SD card] [sd_card]
 * [The WiFi network interface] [wifi]
-* [ThingSpeak] [thingspeak]
+* [The ThingSpeak Server] [thingspeak]
 
 [home]: https://github.com/uraich/IoT4AQ/wiki
 [cpu]: https://github.com/uraich/IoT4AQ/wiki/The-Micro%E2%80%90Controller-CPU-card
@@ -23,4 +23,4 @@
 [sd_card]: https://github.com/uraich/IoT4AQ/wiki/Saving-Data-on-the-SD-card
 [wifi]: https://github.com/uraich/IoT4AQ/wiki/The-WiFi-Network-Interface
 [rtc]: https://github.com/uraich/IoT4AQ/wiki/The-DS1307-Real-Time-Clock
-[thingspeak]: https://github.com/uraich/IoT4AQ/wiki/ThingSpeak
+[thingspeak]: https://github.com/uraich/IoT4AQ/wiki/The-ThingSpeak-Server
