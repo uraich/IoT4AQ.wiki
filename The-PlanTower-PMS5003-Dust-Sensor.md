@@ -125,7 +125,7 @@ If you want to print values in hexadecimal notation instead of the decimal one, 
 
     int a = 0x1ac4;
     Serial.print("a in hex notation: ");
-    Serial.println(a.HEX);
+    Serial.println(a,HEX);
 
 ## The library
 It is not particularly difficult to read the PMS5003 protocol and to extract the values. Nevertheless we provide a library, which makes it even simpler. Here is how it works:
