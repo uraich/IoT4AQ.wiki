@@ -122,6 +122,7 @@ If we shift the 0x37 by one bit:#
     uint8_t c = 0x37 << 1; 
 then we will get 0011 0111 -> 0110 1110 = 0x6e, which corresponds to a multiplication by 2 (check with your calculator)
 If you want to print values in hexadecimal notation instead of the decimal one, this is what you do:
+
     int a = 0x1ac4;
     Serial.print("a in hex notation: ");
     Serial.println(a.HEX);
