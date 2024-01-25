@@ -12,7 +12,7 @@ On the top left of the photo you see a number of connection pads, ... and there 
 * R/W line
 * RS Register select.
 
-This represents a lot of cabling! Fortunately an additional interface board exists, featuring a PCF8574 I2C expander chip, which is essentially a shift register with I2C interface. With 2 signals (SCL and SDA) 8 bit data can be serially injected into the shift register and used in parallel.
+This represents a lot of cabling! Fortunately an additional interface board exists, featuring [a PCF8574 I2C expander chip](https://www.ti.com/lit/ds/symlink/pcf8574.pdf), which is essentially a shift register with I2C interface. With 2 signals (SCL and SDA) 8 bit data can be serially injected into the shift register and used in parallel.
 
 ![Back side of 2004 LCD](images/lcd_back.png)
 
