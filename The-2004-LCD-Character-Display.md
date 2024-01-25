@@ -1,6 +1,6 @@
 # The 2004 LCD Character Display
 ## Introduction
-The 2005 LCD character display can show up to 4 lines of 20 characters each. Each character is defined in a 7x8 pixel matrix of which 5x8 are used (the other pixels provide he spacing between characters). The display therefore needs to have 7*8*20 pixels per row. The display is controlled by a [https://www.sparkfun.com/datasheets/LCD/HD44780.pdf](HD44780 display controller) which contains a ROM defining the pixel arrays for each character. It also has RAM space for 8 user defined characters.
+The 2004 LCD character display can show up to 4 lines of 20 characters each. Each character is defined in a 7x8 pixel matrix of which 5x8 are used (the other pixels provide he spacing between characters). The display therefore needs to have 7*8*20 pixels per row. The display is controlled by a [https://www.sparkfun.com/datasheets/LCD/HD44780.pdf](HD44780 display controller) which contains a ROM defining the pixel arrays for each character. It also has RAM space for 8 user defined characters.
 The characters to be displayed are stored in character RAM, commands like setting cursor, switching back light ... are accomplished through a command register. If you want understand all the details, be ready for a bit of study: The HD44780 data sheet has 60 pages and the PCT8574 another 24.
 
 ![2004 LCD display](images/lcd.png)
