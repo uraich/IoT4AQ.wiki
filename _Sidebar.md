@@ -7,6 +7,8 @@
 * [The DHT11 Temperature and Humidity Sensor] [dht11]
 * [The I2C bus] [i2c]
 * [The Hitachi HD44780 Display Controller] [hd44780]
+* [The DS1307 Real Time Clock] [ds1307]
+* [Writing data to the SD card] [sd_card]
 
 [home]: https://github.com/uraich/IoT4AQ/wiki
 [cpu]: https://github.com/uraich/IoT4AQ/wiki/The-Micro%E2%80%90Controller-CPU-card
