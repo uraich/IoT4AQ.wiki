@@ -17,4 +17,4 @@ This represents a lot of cabling! Fortunately an additional interface board exis
 
 The circuit diagram below shows the connections made by this board.
 
-![Circuit connecting pcf8574 to Hd44780](images/hd44780-pcf8574circuit.png)
+![Circuit connecting pcf8574 to Hd44780](images/pcf8574.png)
