@@ -19,3 +19,12 @@ If we want to write a register on an I2C slave, then first the I2C address of th
 For more details about the I2C protocol as it is used within our two I2C slave modules have a look at the [DS1307 data sheet](https://www.sparkfun.com/datasheets/Components/DS1307.pdf) and the [PCF8574 data sheet](https://www.ti.com/lit/ds/symlink/pcf8574.pdf).
 ## The wire library
 The Arduino SDK provides [the wire library](https://www.arduino.cc/reference/en/language/functions/communication/wire/) of functions allowing to access I2C slave modules.
+In fact, for our exercises we do not really need to understand all the details of the I2C bus since these are hidden in libraries built around the wire library (LiquidCrystal_I2C for the LCD display and RTClib for the DS1307 RTC). For an understanding of the inner workings of these libraries we must know how I2C works. There is also a small program supplied to the workshop, which checks for the I2C devices connected to the bus. This can be very helpful to discover cabling problems and this program uses the wire library directly.
+## Hardware connections
+These are the connections needed to make I2C modules work. You can connect several modules onto the same SCL and SDA lines:
+|   I2C slave  |  ESP32 GPIO |
+|:------------:|:-----------:|
+|Vcc           | 3.3V        |
+|GND           | GND         |
+|SCL           | GPIO 22     |
+|SDA           | GPIO 21     |
