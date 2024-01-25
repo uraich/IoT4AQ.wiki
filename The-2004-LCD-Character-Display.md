@@ -35,7 +35,7 @@ In a typical program we must
 * clear the display
 * set the cursor
 * print text
-  
+The program looks somehow like this:  
 
     #include <LiquidCrystal.h>
     LiquidCrystal_I2C lcd =(0x27,20,4); // The PCF8574 has the I2C address 0x27, it has 20 character per row and 4 rows
