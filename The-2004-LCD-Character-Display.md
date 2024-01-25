@@ -63,3 +63,18 @@ In case of custom characters we have to define the individual pixels in an array
                                                         // 00000  : 0x00
 
 ![cross](images/cross.png)
+
+Once this is done we can save the character in character RAM:
+
+    lcd.create(0,cross); // save it at position zero in the character RAM
+and finally we can use the character:
+
+    lcd.setCursor(5,1); // put the character at the 6th position on the second line
+    lcd.write(0);       // write the character
+
+In case of the measurement data, we can write the frame in setup():
+
+    temperature:   °C
+    humidity:       %
+
+and then only write the measured values at the wanted positions. This avoids flicker.
