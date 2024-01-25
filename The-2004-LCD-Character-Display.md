@@ -18,3 +18,47 @@ This represents a lot of cabling! Fortunately an additional interface board exis
 The circuit diagram below shows the connections made by this board.
 
 ![Circuit connecting pcf8574 to Hd44780](images/pcf8574.png)
+## The LiquidCrystal_I2C library
+This library has been writen for use of the HD44780 in conjunction with the PCF8574 and contains a large number of functions used to drive the display. It allows us to 
+* Write text to the display
+* Clear the display
+* switch the cursor on or off and to make it blink or not
+* Switch the back light on and off
+* Create custom characters 
+and quite a few more. 
+
+In a typical program we must
+* include the LiquidCrystal_I2C include file
+* create a LiquidCrystal_i2C object
+* initialize it
+* switch on the backlight
+* clear the display
+* set the cursor
+* print text
+
+    #include <LiquidCrystal.h>
+    LiquidCrystal_I2C lcd =(0x27,20,4); // The PCF8574 has the I2C address 0x27, it has 20 character per row and 4 rows
+                                        // These two lines go before setup()
+
+    void setup() {
+        lcd.init();                     // initializes the controller
+        lcd.backlight();                // switches back light on
+        lcd.clear();
+        lcd.setCursor(2,0);             // sets the cursor to the third position (we start counting from zero!)
+                                        // of the first row
+        lcd.print("Hello World!);       // display the text
+
+In case of custom characters we have to define the individual pixels in an array:
+
+    uint8_t cross[8] = {0x0,0x1b,0xe,0x4,0xe,0x1b,0x0}; // defines a cross. Take a piece of checkered paper with 5x8 boxes. Extract the
+                                                        // individual bits from the hex values and mark each box on the paper that has 
+                                                        // a one bit associated with it
+                                                        // example cross:
+                                                        // 00000  : 0x00
+                                                        // xxx01  : 0x1b
+                                                        // 0xxx0  : 0x0e
+                                                        // 00x00  : 0x04
+                                                        // 0xxx0  : 0x0e
+                                                        // xxx0x  : 0x1b
+                                                        // 00000  : 0x00
+
