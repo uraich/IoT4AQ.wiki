@@ -9,6 +9,7 @@
 * [The Hitachi HD44780 Display Controller] [hd44780]
 * [The DS1307 Real Time Clock] [rtc]
 * [Writing data to the SD card] [sd_card]
+* [The WiFi network interface] [wifi]
 
 [home]: https://github.com/uraich/IoT4AQ/wiki
 [cpu]: https://github.com/uraich/IoT4AQ/wiki/The-Micro%E2%80%90Controller-CPU-card
@@ -19,4 +20,5 @@
 [i2c]: https://github.com/uraich/IoT4AQ/wiki/The-I2C-Bus
 [hd44780]: https://github.com/uraich/IoT4AQ/wiki/The-2004-LCD-Character-Display
 [sd_card]: https://github.com/uraich/IoT4AQ/wiki/Saving-Data-on-the-SD-card
-[rtc] https://github.com/uraich/IoT4AQ/wiki/The-DS1307-Real-Time-Clock
+[wifi]: https://github.com/uraich/IoT4AQ/wiki/The-WiFi-Network-Interface
+[rtc]: https://github.com/uraich/IoT4AQ/wiki/The-DS1307-Real-Time-Clock
