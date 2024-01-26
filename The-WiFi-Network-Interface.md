@@ -9,11 +9,11 @@ In case of a station interface, and this is what we will use, the ESP32 connects
 ## The WiFi library
 The WiFi library is part of the ESP32 package for the Arduino and must not be separately installed. We do not have the time to explore all the possibilities of network access, the different protocols, clients, servers ... and this page is therefore restricted to the bare minimum needed to make the IoT4AQ demo run.
 
-To get connect to the router, this is what needs to be done:
+To get connected to the router, this is what needs to be done:
 
     #include <WiFi.h>
     const char *ssid =     "your SSID";  // of course you must replace "your SSID" with the name of your WiFi network
-    const char* password = "your WiFi password
+    const char* password = "your WiFi password";
 
     void setup() {
         WiFi.begin(ssid,password);                 // connect to the network
