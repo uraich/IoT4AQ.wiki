@@ -90,11 +90,11 @@ In our first code we have already seen a conditional statement, which was not ee
         delay(10);
 Conditional statements have the form
 
-    if (condition)  // if a single statement is executed when the condition evaluates to true
+    if (condition)  // a single statement is executed when the condition evaluates to true
         statement;
 or
 
-    if (condition) { // if the true condition results in the execution of a block of statements
+    if (condition) { // the true condition results in the execution of a block of statements
         statement 1;
         statement 2;
         ...
