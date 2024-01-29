@@ -35,5 +35,5 @@ Typically, this is what you need to do in order to write a file:
             measFile = SD.open("/meas.txt",FILE_WRITE);  // create the file
         // now we can write the file
         measFile.println("Hello");
-        measFilee.close()
+        measFile.close()
     }
