@@ -17,6 +17,7 @@ The SD library provides two classes: SD class and File class, which allow to
 * check if a file exists
 * open and close files for reading and writing
 * read and write files
+
 The description of the library can be found at [arduino.cc/reference/en/libraries/sd/](https://www.arduino.cc/reference/en/libraries/sd/)  
 Typically, this is what you need to do in order to write a file:
 
