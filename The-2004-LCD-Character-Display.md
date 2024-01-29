@@ -80,7 +80,7 @@ and finally we can use the character:
 
 In case of the measurement data, we can write the frame in setup():
 
-    temperature:   °C
+    temperature:   °C  // ° is a user defined character
     humidity:       %
 
 and then only write the measured values at the wanted positions. This avoids flicker.
