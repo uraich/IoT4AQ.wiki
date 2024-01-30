@@ -38,3 +38,12 @@ Here is a photo of the module:
 and the register layout:
 
 ![DS3231 registers](images/ds3231Regs.png)
+
+## RTClib
+[RTClib](https://github.com/adafruit/RTClib) works for a series of different RTCs:
+* DS3231 Precision RTC
+* PCF8523 RTC
+* DS1307 RTC
+
+## BCD
+When working on the PMS5003 we saw binary coding of integer values in hexadecimal format. BCD works in a similar fashion only that a 4 bit value spills over to the next higher digit not at 15 (0xf) but at 9. The binary value 0010 0110 therefore represents 26. In order to convert from binary encoding to BCD and back we need conversion routines. Since the DS3231 registers only contain 8 bits, these conversion routines stay very simple. When using RTClib, it is the library which performs the conversions.
