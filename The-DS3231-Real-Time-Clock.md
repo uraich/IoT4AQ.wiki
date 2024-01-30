@@ -36,4 +36,5 @@ Here is a photo of the module:
 ![DS3231](images/ds3231.png)
 
 and the register layout:
+
 ![DS3231 registers](images/ds3231Regs.png)
