@@ -10,8 +10,11 @@ SPI stands for **S**erial **P**eripheral **I**nterface. For more details please 
 | CS or SS (active low)  |  GPIO 5                 | Chip Select               |                                     | 
 
 As we can see from the table, SPI does not transmit an address for the device to be accessed but it uses a chip select instead. This allows to increase transfer speed since essentially only a shift register is needed to recuperate the serial data. SPI is used when high speed is needed as for SD cards or high resolution TFT screens.
-** The SD card
-When the IoT4AQ system is offline, data can be saved on an SD card. The ESP32 supplies the SPI hardware interface and the Arduino SDK provides the libraries needed to access the card through a VFat file system.  
+## The SD card
+When the IoT4AQ system is offline, data can be saved on an SD card. The ESP32 supplies the SPI hardware interface and the Arduino SDK provides the libraries needed to access the card through a VFat file system.
+
+![SD card interface](images/sd_card.png)  
+
 The SD library provides two classes: SD class and File class, which allow to 
 * create and remove files and directories
 * check if a file exists
