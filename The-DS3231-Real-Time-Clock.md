@@ -64,14 +64,14 @@ A typical program to read the DS3231 would do this:
             Serial.println("Please run a program to set the DS3231, which switches the oscillator on");
             return;
         }
-        // get the time from the ds1307 using the RTClib now() method
+        // get the time from the ds3231 using the RTClib now() method
         // this returns a DateTime object which can be printed using the
         // toString() method
   
-       now = ds1307.now();
+       now = ds3231.now();
        char timeFormat[] = "DDD DD.MMM YYYY hh:mm:ss";
   
-       Serial.print("The current date and time on the DS1307: ");
+       Serial.print("The current date and time on the DS3231: ");
        Serial.println(now.toString(timeFormat));
     }
 
