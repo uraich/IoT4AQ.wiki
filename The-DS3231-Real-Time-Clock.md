@@ -41,9 +41,9 @@ and the register layout:
 
 ## RTClib
 [RTClib](https://github.com/adafruit/RTClib) works for a series of different RTCs:
-* DS3231 Precision RTC
-* PCF8523 RTC
-* DS1307 RTC
+* [DS3231 Precision RTC](https://www.analog.com/media/en/technical-documentation/data-sheets/DS3231.pdf)
+* [PCF8523 RTC](https://www.nxp.com/docs/en/data-sheet/PCF8523.pdf)
+* [DS1307 RTC](https://www.analog.com/media/en/technical-documentation/data-sheets/DS1307.pdf)
 
 A typical program to read the DS3231 would do this:
 
