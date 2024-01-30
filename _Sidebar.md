@@ -22,5 +22,5 @@
 [hd44780]: https://github.com/uraich/IoT4AQ/wiki/The-2004-LCD-Character-Display
 [sd_card]: https://github.com/uraich/IoT4AQ/wiki/Saving-Data-on-the-SD-card
 [wifi]: https://github.com/uraich/IoT4AQ/wiki/The-WiFi-Network-Interface
-[rtc]: https://github.com/uraich/IoT4AQ/wiki/The-DS1307-Real-Time-Clock
+[rtc]: https://github.com/uraich/IoT4AQ/wiki/The-DS3231-Real-Time-Clock
 [thingspeak]: https://github.com/uraich/IoT4AQ/wiki/The-ThingSpeak-Server
