@@ -45,5 +45,35 @@ and the register layout:
 * PCF8523 RTC
 * DS1307 RTC
 
+A typical program to read the DS3231 would do this:
+
+    #include <RTClib.h>
+    
+    void setup(){
+        RTC_DS3231 ds3231;
+        DateTime now;
+
+        Serial.begin(115200);
+        if (!ds3231.begin()) {
+            Serial.println("Could not find the DS3231 on the I2C bus");
+            Serial.println("Please check the wiring");
+            return;
+        }
+        if (!ds3231.isrunning()) {
+            Serial.println("DS3231 Oscillator is switched off");
+            Serial.println("Please run a program to set the DS3231, which switches the oscillator on");
+            return;
+        }
+        // get the time from the ds1307 using the RTClib now() method
+        // this returns a DateTime object which can be printed using the
+        // toString() method
+  
+       now = ds1307.now();
+       char timeFormat[] = "DDD DD.MMM YYYY hh:mm:ss";
+  
+       Serial.print("The current date and time on the DS1307: ");
+       Serial.println(now.toString(timeFormat));
+    }
+
 ## BCD
-When working on the PMS5003 we saw binary coding of integer values in hexadecimal format. BCD works in a similar fashion only that a 4 bit value spills over to the next higher digit not at 15 (0xf) but at 9. The binary value 0010 0110 therefore represents 26. In order to convert from binary encoding to BCD and back we need conversion routines. Since the DS3231 registers only contain 8 bits, these conversion routines stay very simple. When using RTClib, it is the library which performs the conversions.
+When working on the PMS5003 we saw binary coding of integer values in hexadecimal format. BCD works in a similar fashion, only that a 4 bit value spills over to the next higher digit not at 15 (0xf), but at 9. The binary value 0010 0110 therefore represents 26. In order to convert from binary encoding to BCD and back we need conversion routines. Since the DS3231 registers only contain 8 bits, these conversion routines stay very simple. When using RTClib, it is the library which performs the conversions.
