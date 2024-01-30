@@ -2,9 +2,9 @@
 ## Introduction
 We have two Real Time Clocks (RTCs) in the system:
 * an RTC integrated into the ESP32 CPU chip
-* an external, battery backed DS1307 RTC with I2C interface
+* an external, battery backed DS3231 RTC with I2C interface
 
-The RTC on the ESP32 is set to 1. Jan 1970 00:00:00 after each reset. If the ESP32 is within reach of a WiFi network, the ESP32 RTC can be set to the correct time recovered over the Internet through NTP. (**T**he **N**etwork Time **P**rotocol). In this case the external DS1307 RTC is not needed. If we are running in an environment without Internet, the DS1307 is the only possibility to recover the time. In this case the DS1307 must be set before, either in an environment with Internet access, or by setting it manually (you hard code the time into a program setting the DS1307 and run it at the wanted time) and of course you need battery backup to keep the time even if the ESP32 is not powered.
+The RTC on the ESP32 is set to 1. Jan 1970 00:00:00 after each reset. If the ESP32 is within reach of a WiFi network, the ESP32 RTC can be set to the correct time recovered over the Internet through NTP. (**T**he **N**etwork Time **P**rotocol). In this case the external DS3231 RTC is not needed. If we are running in an environment without Internet, the DS3231 is the only possibility to recover the time. In this case the DS3231 must be set before, either in an environment with Internet access, or by setting it manually (you hard code the time into a program setting the DS3231 and run it at the wanted time) and of course you need battery backup to keep the time even if the ESP32 is not powered.
 
 ## The ESP32 
 The [ESP32Time library](https://github.com/fbiego/ESP32Time) provides functions to set and read the time. Several calls return a value of type _String_. C++ implements  a _String_ class in addition to the C-type string, which we have seen before. The C string is simply an array of characters terminated by a zero, while _String_ is a C++ class. The values of RSP32Time methods however return a C++ String class. You will have to read the [C++ String documentation](https://cplusplus.com/reference/string/string/) to learn more. There is a function _c_str()_ which converts a C++ String into a C string:
@@ -30,5 +30,5 @@ Setting the ESP32 RTC using NTP is not particularly difficult:
     configTime(gmtOffset_sec, daylightOffset_sec, ntpServer);
     
 ## The Ds1307 RTC
-The [DS1307](https://www.analog.com/media/en/technical-documentation/data-sheets/DS1307.pdf) **R**eal **T**ime **C**lock by Maxim Integrated is an I2C chip, which keeps time and date. It runs on a standard 32.768kHz Quartz Crystal. In addition to 8 time keeping registers it features 56 bytes of RAM. All registers are battery backed and keep their state even when the ESP32 is not powered.
+The [DS3231](https://www.analog.com/media/en/technical-documentation/data-sheets/DS3231.pdf) **R**eal **T**ime **C**lock by Maxim Integrated is an I2C chip, which keeps time and date. It runs on a standard 32.768kHz Quartz Crystal. In addition to 8 time keeping registers it features 56 bytes of RAM. All registers are battery backed and keep their state even when the ESP32 is not powered.
 Here is the register layout:
