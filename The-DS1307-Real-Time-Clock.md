@@ -6,7 +6,7 @@ We have two Real Time Clocks (RTCs) in the system:
 
 The RTC on the ESP32 is set to 1. Jan 1970 00:00:00 after each reset. If the ESP32 is within reach of a WiFi network, the ESP32 RTC can be set to the correct time recovered over the Internet through NTP. (**T**he **N**etwork Time **P**rotocol). In this case the external DS1307 RTC is not needed. If we are running in an environment without Internet, the DS1307 is the only possibility to recover the time. In this case the DS1307 must be set before, either in an environment with Internet access, or by setting it manually (you hard code the time into a program setting the DS1307 and run it at the wanted time) and of course you need battery backup to keep the time even if the ESP32 is not powered.
 
-** The ESP32 
+## The ESP32 
 The [ESP32Time library](https://github.com/fbiego/ESP32Time) provides functions to set and read the time. Several calls return a value of type _String_. C++ implements the C-type string which we have seen before. This is simply an array of characters terminated by a zero. The values of RSP32Time methods however return a C++ String class. You will have to read the [C++ String documentation](https://cplusplus.com/reference/string/string/) to learn more. There is a function _c_str()_ which converts a C++ String into a C string:
 
     #include <ESP32Time.h>
