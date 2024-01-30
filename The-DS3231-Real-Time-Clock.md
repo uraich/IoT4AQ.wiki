@@ -30,7 +30,7 @@ Setting the ESP32 RTC using NTP is not particularly difficult:
     configTime(gmtOffset_sec, daylightOffset_sec, ntpServer);
     
 ## The DS3231 RTC
-The [DS3231](https://www.analog.com/media/en/technical-documentation/data-sheets/DS3231.pdf) **R**eal **T**ime **C**lock by Maxim Integrated is an I2C chip, which keeps time and date. It runs on a standard 32.768kHz Quartz Crystal. In addition to 8 time keeping registers it features 56 bytes of RAM. All registers are battery backed and keep their state even when the ESP32 is not powered.
+The [DS3231](https://www.analog.com/media/en/technical-documentation/data-sheets/DS3231.pdf) **R**eal **T**ime **C**lock by Maxim Integrated is an I2C chip, which keeps time and date. It runs on a standard 32.768kHz Quartz Crystal. Time and date are kept in the first 8 registers while the other registers allow to set alarms, read the current temperature and control the oscillator or the alarm interrupt / square wave output. The time and date registers are coded in BCD (**B**inary **C**oded **D**ecimal). All registers are battery backed and keep their state even when the ESP32 is not powered.
 Here is a photo of the module:
 
 ![DS3231](images/ds3231.png)
