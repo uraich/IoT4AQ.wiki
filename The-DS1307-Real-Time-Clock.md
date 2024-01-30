@@ -15,4 +15,16 @@ The [ESP32Time library](https://github.com/fbiego/ESP32Time) provides functions 
     char *date_time;
     date_time = (char *) esp32RTC.getTime("%H:%M:%S %d %b %Y").c_str()
 
-_(char *)_ is a type cast. esp32RTC.getTime() returns a _const char *_ and we tell the compiler to interpret it as a _char *_.
+_(char *)_ is a type cast. esp32RTC.getTime() returns a _const char *_ and we tell the compiler to interpret it as a _char *_. This is how date_time is defined.
+ 
+Setting the ESP32 RTC using NTP is not particularly difficult:
+
+    const char* ntpServer = "pool.ntp.org";  // use this NTP server
+
+    const long  gmtOffset_sec = 0;           // use UTC
+    const int   daylightOffset_sec = 0;
+
+    // connect to the WiFi network
+    ...
+    // Init and get the time
+    configTime(gmtOffset_sec, daylightOffset_sec, ntpServer);    
