@@ -248,8 +248,8 @@ You can do the same thing with other data types like integers of floats. In this
 
 Question: What will be the result of the following code?
 
-    char *h1 = "Hello World!";
-    char *h2 = "Hello World!";
+    char h1[] = "Hello World!";
+    char h2[] = "Hello World!";
     if (h1 == h2)
         Serial.println("The strings are equal");
     else
