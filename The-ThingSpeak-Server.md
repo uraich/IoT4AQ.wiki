@@ -11,7 +11,7 @@ Each channel can have a maximum of eight fields, which corresponds to eight sens
 ![ThingSpeak Channels](images/ts_channels.png)
 
 For each field that you enable, a chart will be created. These charts display the values that have been received by ThingSpeak for the corresponding field.
-A limited number of widget is available showing the current state of the sensor.
+A limited number of widgets is available showing the current state of the sensor.
 
 ![ThingSpeak Widgets](images/widgets.png)
 
