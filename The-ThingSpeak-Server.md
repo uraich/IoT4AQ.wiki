@@ -44,3 +44,21 @@ In the Arduino source code we must include "ThingSpeak.h" as the last include fi
         // initialization of Serial, sensors ...  
         ThingSpeak.begin(client);
     }
+
+Finally we can set the channel fields and send the REST message to ThingSpeak and check if the message has been correctly received (HTTP_SUCCESS is defined to be 200, which is the HTTP code for success).
+
+    ThingSpeak.setField(1, temperature_f);
+    ThingSpeak.setField(2, humidity_f);
+    ThingSpeak.setField(3, pm_1_0_f);
+    ThingSpeak.setField(4, pm_2_5_f);
+    ThingSpeak.setField(5, pm_10_f);
+  
+    // write to the ThingSpeak channel
+    int retCode = ThingSpeak.writeFields(channel_ID, API_write_key);
+    if(retCode == HTTP_SUCCESS){
+       Serial.println("Channel update successful.");
+    }
+  else{
+    Serial.println("Problem updating channel. HTTP error code " + String(retCode));
+  }
+    
