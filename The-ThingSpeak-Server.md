@@ -14,3 +14,8 @@ For each field that you enable, a chart will be created. These charts display th
 A limited number of widget is available showing the current state of the sensor.
 
 ![ThingSpeak Widgets](images/widgets.png)
+
+For the IoT4AQ demo I have created a gauge for temperature and humidity in addition to the charts for
+* temperature
+* humidity
+* pm 1.0, pm 2.5, pm 10 dust concentration measurements
