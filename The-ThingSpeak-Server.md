@@ -37,3 +37,10 @@ Like for sensor readout or the LCD display, there is a ThingSpeak Arduino librar
     const char *API_read_key       = "RRRRRRRRRRRRRRRR";
     const char *API_user_key       = "UUUUUUUUUUUUUUUU";
 
+In the Arduino source code we must include "ThingSpeak.h" as the last include file. Then the WiFi connection must be established, a WiFi client must be created and the ThingSpeak library must be initialized (which is of course done in setup()).
+
+    WiFiClient client; // created as a global variable
+    void setup(){
+        // initialization of Serial, sensors ...  
+        ThingSpeak.begin(client);
+    }
