@@ -8,7 +8,7 @@ In order to create a dash board with widgets that show the results from your sen
 
 Each channel can have a maximum of eight fields, which corresponds to eight sensor values. 
 
-![ThingSpeak Channels](images/ts_channels)
+![ThingSpeak Channels](images/ts_channels.png)
 
 For each field that you enable, a chart will be created. These charts display the values that have been received by ThingSpeak for the corresponding field.
 A limited number of widget is available showing the current state of the sensor.
