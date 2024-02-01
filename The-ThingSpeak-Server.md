@@ -58,7 +58,7 @@ Finally we can set the channel fields and send the REST message to ThingSpeak an
     if(retCode == HTTP_SUCCESS){
        Serial.println("Channel update successful.");
     }
-  else{
-    Serial.println("Problem updating channel. HTTP error code " + String(retCode));
-  }
+    else{
+        Serial.println("Problem updating channel. HTTP error code " + String(retCode));
+    }
     
