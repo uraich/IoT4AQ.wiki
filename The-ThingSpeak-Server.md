@@ -21,4 +21,8 @@ For the IoT4AQ demo I have created a gauge for temperature and humidity in addit
 * pm 1.0, pm 2.5, pm 10 dust concentration measurements
 ## Sending data to ThingSpeak
 ThingSpeak gives you the choice to communicate with its server either using the REST API (**RE**presentational **S**tate **T**ransfer) or the MQTT (**M**essage **Q**ueue **T**elemetry **T**ransport) protocol. During this workshop we will restrict ourselves to the REST API, which conforms to the HTTP protocol. 
+In order to access the channel you need a number of keys. First you need the channel ID which is given at the top of the dashboard screen.
+
+![Channel ID](images/channel_id.png)
+
 When a channel is created it is considered private and you need an API key to get access to it. There are 
