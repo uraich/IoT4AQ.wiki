@@ -19,3 +19,6 @@ For the IoT4AQ demo I have created a gauge for temperature and humidity in addit
 * temperature
 * humidity
 * pm 1.0, pm 2.5, pm 10 dust concentration measurements
+## Sending data to ThingSpeak
+ThingSpeak gives you the choice to communicate with its server either using the REST API (**RE**presentational **S**tate **T**ransfer) or the MQTT (**M**essage **Q**ueue **T**elemetry **T**ransport) protocol. During this workshop we will restrict ourselves to the REST API, which conforms to the HTTP protocol. 
+When a channel is created it is considered private and you need an API key to get access to it. There are 
