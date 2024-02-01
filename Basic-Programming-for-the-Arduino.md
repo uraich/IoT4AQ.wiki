@@ -5,7 +5,7 @@ When we start writing a new program File->New Sketch (and Arduino program is cal
 
 ![Arduino program layout](images/prog_layout.png)
 
-The structure of a micro-controller program is always the same. There is a block of code which initializes the hardware and maybe some variables. This code, the function void setup() is executed only once. Then there is the void loop() function, which is executed repeatedly. All instructions in this function (for the moment there are none) are sequentially executed and when we get to the end of the code, we jumps back to its beginning and execute the code again. This is done forever (or until we switch off the machine or load another program).
+The structure of a micro-controller program is always the same. There is a block of code which initializes the hardware and maybe some variables. This code, the function void setup(), is executed only once. Then there is the void loop() function, which is executed repeatedly. All instructions in this function (for the moment there are none) are sequentially executed and when we get to the end of the code, we jumps back to its beginning and execute the code again. This is done forever (or until we switch off the machine or load another program).
 We see more about how functions work, later in this chapter.
 
 ## Variables and assignments
@@ -248,8 +248,8 @@ You can do the same thing with other data types like integers of floats. In this
 
 Question: What will be the result of the following code?
 
-    char *h1 = "Hello World!";
-    char *h2 = "Hello World!";
+    char h1[] = "Hello World!";
+    char h2[] = "Hello World!";
     if (h1 == h2)
         Serial.println("The strings are equal");
     else

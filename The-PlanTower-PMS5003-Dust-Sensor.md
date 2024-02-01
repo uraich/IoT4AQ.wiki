@@ -14,8 +14,8 @@ The connections are made as follows:
 | Pin 1             | Vcc                      | 5V                    |
 | Pin 2             | GND                      | GND                   |
 | Pin 3             | Set (suspend mode)       | not used              |
-| Pin 4             | Rx                       | GPIO 17               |
-| Pin 5             | Tx                       | GPIO 16               |
+| Pin 4             | Rx                       | GPIO 17 (UART2 TX)    |
+| Pin 5             | Tx                       | GPIO 16 (UART2 RX     |
 | Pin 6             | Reset                    | not used              |
 | Pin 7             | NC (not connected)       |                       |
 
