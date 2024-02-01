@@ -27,4 +27,13 @@ In order to access the channel you need a number of keys. First you need the cha
 
 When a channel is created it is considered private and you need API keys to get access to it. Click on the API Keys tab, which will show you a key for reading and another one for writing. If you want to clear the channel from previous data or you want to remove the channel altogether using the REST API, you need the user API key in addition. You can get it clicking on the user button (UR at the top right) and selecting _My Profile_. You can also make a channel public and give access to anybody. Have a look at _Channel Settings_ to find out how to accomplish this.
 ## The ThingSpeak library
-Like for sensor readout or the LCD display, there is a ThingSpeak Arduino library, which hides or the protocol details from you.
+Like for sensor readout or the LCD display, there is a ThingSpeak Arduino library, which hides or the protocol details from you. In my demo I created _secret.h_, a separate include file, containing all the keys and passwords:
+
+    const char *ssid      = "your SSID"
+    const char *password  = "your password"
+
+    const unsigned long channel_ID =  2413223; 
+    const char *API_write_key      = "WWWWWWWWWWWWWWWW";
+    const char *API_read_key       = "RRRRRRRRRRRRRRRR";
+    const char *API_user_key       = "UUUUUUUUUUUUUUUU";
+
