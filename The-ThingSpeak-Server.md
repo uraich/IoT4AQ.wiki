@@ -45,7 +45,7 @@ In the Arduino source code we must include "ThingSpeak.h" as the last include fi
         ThingSpeak.begin(client);
     }
 
-Finally we can set the channel fields and send the REST message to ThingSpeak and check if the message has been correctly received (HTTP_SUCCESS is defined to be 200, which is the HTTP code for success).
+Finally we can set the channel fields, send the REST message to ThingSpeak and check if the message has been correctly received (HTTP_SUCCESS is defined to be 200, which is the HTTP code for success).
 
     ThingSpeak.setField(1, temperature_f);
     ThingSpeak.setField(2, humidity_f);
