@@ -25,4 +25,4 @@ In order to access the channel you need a number of keys. First you need the cha
 
 ![Channel ID](images/channel_id.png)
 
-When a channel is created it is considered private and you need API keys to get access to it. Click on the API Keys tab, which will show you a key for reading and another one for writing. If you want to clear the channel from previous data or you want to remove the channel altogether using the REST API, you need the user AOI key in addition. You can get it clicking on the user button (UR at the top right) and selecting _My Profile_.
+When a channel is created it is considered private and you need API keys to get access to it. Click on the API Keys tab, which will show you a key for reading and another one for writing. If you want to clear the channel from previous data or you want to remove the channel altogether using the REST API, you need the user AOI key in addition. You can get it clicking on the user button (UR at the top right) and selecting _My Profile_. You can also make a channel public and give access to anybody. Have a look at _Channel Settings_ to find out how to accomplish this.
