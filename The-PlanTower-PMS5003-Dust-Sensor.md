@@ -101,11 +101,36 @@ Since 8 + 8 = 16 and we have the carry over at 15 we get 0x08 + 0x08 = 0x10 and 
 
 ![Hex Calculator](images/hexcalc.png)
 
+
 ## ASCII encoding
 Now that we know how numbers are encoded, what about characters? How do we encode "Hello World!" ?
 In fact, each character is encoded as an 8 bit number as follows:
 
 ![ASCII table](images/ASCII-Table-wide.png)
+
+Here is a little program that shows, how "Hello World!" is encoded:
+
+    void setup () {
+        char *hello = "Hello World!";
+        uint8_t *helloPtr = (uint8_t *) hello;
+        Serial.begin(115200);
+        while (!Serial)
+            delay(10);
+
+        while (*helloPtr != '\0') { // go through the C string until you find
+                                    // the terminating zero
+
+            Serial.print("0x");
+            Serial.print(*helloPtr++,HEX);
+            Serial.print(", ");
+        }
+        Serial.print("0x");
+        Serial.print(*helloPtr);
+    }
+
+Here is the result. Please compare it to the ASCII table above:
+
+    0x48, 0x65, 0x6C, 0x6C, 0x6F, 0x20, 0x57, 0x6F, 0x72, 0x6C, 0x64, 0x21, 0x0
 
 ### Bit-wise logical operations
 C++ has operators that allow bit-wise logical operations, namely
