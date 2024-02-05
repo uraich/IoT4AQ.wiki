@@ -88,3 +88,7 @@ When working on the PMS5003 we saw binary coding of integer values in hexadecima
     ... connect to WiFi
     // Init and get the time
     configTime(gmtOffset_sec, daylightOffset_sec, ntpServer); // This takes date and time from NTP and sets the ESP32 RTC
+
+If the ESP32 has no Internet access, then we must recuperate date and time from the DS3231 and use this information to set the internal RTC. Once the RTC is correctly initialized we can use the following functions to access the current date and time:
+
+![ESP32Time library](images/esp32Time.png)
