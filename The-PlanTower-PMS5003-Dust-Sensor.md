@@ -105,6 +105,7 @@ Since 8 + 8 = 16 and we have the carry over at 15 we get 0x08 + 0x08 = 0x10 and 
 Now that we know how numbers are encoded, what about characters? How do we encode "Hello World!" ?
 In fact, each character is encoded as an 8 bit number as follows:
 
+![ASCII table](images/ASCII-Table-wide.png)
 
 ### Bit-wise logical operations
 C++ has operators that allow bit-wise logical operations, namely
