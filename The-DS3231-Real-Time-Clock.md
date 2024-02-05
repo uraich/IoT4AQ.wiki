@@ -79,7 +79,7 @@ A typical program to read the DS3231 would do this:
 When working on the PMS5003 we saw binary coding of integer values in hexadecimal format. BCD works in a similar fashion, only that a 4 bit value spills over to the next higher digit not at 15 (0xf), but at 9. The binary value 0010 0110 therefore represents 26. In order to convert from binary encoding to BCD and back we need conversion routines. Since the DS3231 registers only contain 8 bits, these conversion routines stay very simple. When using RTClib, it is the library which performs the conversions. When accessing the DS3231 directly, using the wire library, then this is the job of the programmer.
 
 ## ESP32Time
-[ESP32Time](https://github.com/fbiego/ESP32Time?tab=readme-ov-file) is the Arduino library giving access to the RTC internal to the ESP32. Usually this RTC is set at the beginning of the program getting the current date and time from the Internet using the **N**etwork **T**ime **P**rotocol (NTP). This can be done with the program below:
+[ESP32Time](https://github.com/fbiego/ESP32Time?tab=readme-ov-file) is the Arduino library giving access to the RTC, internal to the ESP32. Usually this RTC is set at the beginning of the program getting the current date and time from the Internet using the **N**etwork **T**ime **P**rotocol (NTP). This can be done with the program below:
 
     const char* ntpServer = "pool.ntp.org"; // the NTP server from which to pick date and time
     const long  gmtOffset_sec = 0;          // use UTC, otherwise use the offset of your time zone
