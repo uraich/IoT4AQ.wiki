@@ -121,7 +121,8 @@ Here is a little program that shows, how "Hello World!" is encoded:
                                     // the terminating zero
 
             Serial.print("0x");
-            Serial.print(*helloPtr++,HEX);
+            Serial.print(*helloPtr++,HEX); // print the contents of the memory location to which helloPtr points
+                                           // increment the pointer (which now points to the next character)
             Serial.print(", ");
         }
         Serial.print("0x");
