@@ -129,7 +129,7 @@ Here is a little program that shows, how "Hello World!" is encoded:
         Serial.print(*helloPtr);
     }
 
-Here is the result. Please compare it to the ASCII table above:
+... and here the result. Please compare it to the ASCII table above:
 
     0x48, 0x65, 0x6C, 0x6C, 0x6F, 0x20, 0x57, 0x6F, 0x72, 0x6C, 0x64, 0x21, 0x0
 
