@@ -1,4 +1,4 @@
-![ASCII table](images/ASCII-Table-wide.png)# Introduction
+# Introduction
 The Plantower PMS5003 is a sensor measuring the dust concentration in air. It communicates with its micro-controller over a serial line running at 9600 baud. 
 The photos below show the sensor and a connection PCB that allows to easily connect the module to the ESP32.
 
