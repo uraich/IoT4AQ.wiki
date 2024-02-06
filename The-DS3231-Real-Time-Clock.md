@@ -55,14 +55,25 @@ When accessing the DS3231 using straight I2C functions provided by the [Wire lib
     Wire.begin(); // initialize the Wire library
     Wire.beginTransmission/DS3231_ADDRESS)
     err = Wire.endTransmission(); // if we get an error, then no I2C slave with the requires address has been found
-    // now we can read the time registers    
-    Wire.beginTransmission(DS1307_ADDRESS);
-    Wire.write(DS1307_TIME); // write the register address
+
+    // check if the oscillator is enabled
+    Wire.beginTransmission(DS3231_CTRL);
+    Wire.write(DS3231_CTRL); // write the control register address
+    Wire.endTransmission(); 
+    Wire.requestFrom(DS3231_ADDRESS,1); // ask for 1 byte
+    ctrl = Wire.read();                 // get the contents of the control register
+    if (ctrl & 0x80) {
+        Serial.println("Oscillator is not running");
+        return;
+    }                              
+    // now we can read the time registers   
+    Wire.beginTransmission(DS3231_ADDRESS);
+    Wire.write(DS3231_TIME); // write the register address
     Wire.endTransmission();
   
-    Wire.requestFrom(DS1307_ADDRESS,TIME_SIZE); // ask for 8 bytes
+    Wire.requestFrom(DS3231_ADDRESS,TIME_SIZE); // ask for 8 bytes
     while (Wire.available()) {
-        *ds1307TimeBufPtr++ = Wire.read();
+        *ds3231TimeBufPtr++ = Wire.read();
         bytes_read++;
         if (bytes_read > TIME_SIZE)
 	break;
