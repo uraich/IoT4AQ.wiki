@@ -49,7 +49,7 @@ When accessing the DS3231 using straight I2C functions provided by the [Wire lib
     #define TIME_SIZE         8 // number of time and date registers
 
     ... in setup():
-    byte err;
+    byte err,ctrl;
     int bytes_read = 0;
     char ds1307TimeBuf[TIME_SIZE];  // save the date and time values into this buffer
     char *ds1307TimeBufPtr = ds1307TimeBuf;
@@ -63,6 +63,7 @@ When accessing the DS3231 using straight I2C functions provided by the [Wire lib
     Wire.write(DS3231_CTRL); // write the control register address
     Wire.endTransmission(); 
     Wire.requestFrom(DS3231_ADDRESS,1); // ask for 1 byte
+    while (!Wire.available()) ;         // wait until the data are ready
     ctrl = Wire.read();                 // get the contents of the control register
     if (ctrl & 0x80) {
         Serial.println("Oscillator is not running");
