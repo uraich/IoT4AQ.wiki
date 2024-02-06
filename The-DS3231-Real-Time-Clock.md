@@ -39,6 +39,8 @@ and the register layout:
 
 ![DS3231 registers](images/ds3231Regs.png)
 
+## Accessing the DS3231 using I2C access routines
+
 ## RTClib
 [RTClib](https://github.com/adafruit/RTClib) works for a series of different RTCs:
 * [DS3231 Precision RTC](https://www.analog.com/media/en/technical-documentation/data-sheets/DS3231.pdf)
