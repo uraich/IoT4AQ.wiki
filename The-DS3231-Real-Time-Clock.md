@@ -40,6 +40,34 @@ and the register layout:
 ![DS3231 registers](images/ds3231Regs.png)
 
 ## Accessing the DS3231 using I2C access routines
+When accessing the DS3231 using straight I2C functions provided by the [Wire library](https://www.arduino.cc/reference/en/language/functions/communication/wire/) we can first check if the DS3231 is visible on the I2C bus:
+
+    #include <Wire.h>
+    #define DS3231_ADDRESS 0x68 // I2C address of the DS3231 chip
+    #define DS3231_TIME    0x00 // register start address of the time and date registers
+    #define DS3231_CTRL    0x0e // address of control register
+    #define TIME_SIZE         8 // number of time and date registers
+
+    ... in setup():
+    byte err;
+    int bytes_read = 0;
+
+    Wire.begin(); // initialize the Wire library
+    Wire.beginTransmission/DS3231_ADDRESS)
+    err = Wire.endTransmission(); // if we get an error, then no I2C slave with the requires address has been found
+    // now we can read the time registers    
+    Wire.beginTransmission(DS1307_ADDRESS);
+    Wire.write(DS1307_TIME); // write the register address
+    Wire.endTransmission();
+  
+    Wire.requestFrom(DS1307_ADDRESS,TIME_SIZE); // ask for 8 bytes
+    while (Wire.available()) {
+        *ds1307TimeBufPtr++ = Wire.read();
+        bytes_read++;
+        if (bytes_read > TIME_SIZE)
+	break;
+    }
+  Wire.endTransmission(); 
 
 ## RTClib
 [RTClib](https://github.com/adafruit/RTClib) works for a series of different RTCs:
