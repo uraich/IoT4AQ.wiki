@@ -51,7 +51,9 @@ When accessing the DS3231 using straight I2C functions provided by the [Wire lib
     ... in setup():
     byte err;
     int bytes_read = 0;
-
+    char ds1307TimeBuf[TIME_SIZE];  // save the date and time values into this buffer
+    char *ds1307TimeBufPtr = ds1307TimeBuf;
+    
     Wire.begin(); // initialize the Wire library
     Wire.beginTransmission/DS3231_ADDRESS)
     err = Wire.endTransmission(); // if we get an error, then no I2C slave with the requires address has been found
