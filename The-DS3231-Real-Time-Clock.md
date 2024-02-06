@@ -82,6 +82,9 @@ When accessing the DS3231 using straight I2C functions provided by the [Wire lib
     }
   Wire.endTransmission(); 
 
+## BCD
+When working on the PMS5003 we saw binary coding of integer values in hexadecimal format. BCD works in a similar fashion, only that a 4 bit value spills over to the next higher digit not at 15 (0xf), but at 9. The binary value 0010 0110 therefore represents 26. In order to convert from binary encoding to BCD and back we need conversion routines. Since the DS3231 registers only contain 8 bits, these conversion routines stay very simple. When using RTClib, it is the library which performs the conversions. When accessing the DS3231 directly, using the wire library, then this is the job of the programmer.
+
 ## RTClib
 [RTClib](https://github.com/adafruit/RTClib) works for a series of different RTCs:
 * [DS3231 Precision RTC](https://www.analog.com/media/en/technical-documentation/data-sheets/DS3231.pdf)
@@ -117,9 +120,6 @@ A typical program to read the DS3231 would do this:
        Serial.print("The current date and time on the DS3231: ");
        Serial.println(now.toString(timeFormat));
     }
-
-## BCD
-When working on the PMS5003 we saw binary coding of integer values in hexadecimal format. BCD works in a similar fashion, only that a 4 bit value spills over to the next higher digit not at 15 (0xf), but at 9. The binary value 0010 0110 therefore represents 26. In order to convert from binary encoding to BCD and back we need conversion routines. Since the DS3231 registers only contain 8 bits, these conversion routines stay very simple. When using RTClib, it is the library which performs the conversions. When accessing the DS3231 directly, using the wire library, then this is the job of the programmer.
 
 ## ESP32Time
 [ESP32Time](https://github.com/fbiego/ESP32Time?tab=readme-ov-file) is the Arduino library giving access to the RTC, internal to the ESP32. Usually this RTC is set at the beginning of the program getting the current date and time from the Internet using the **N**etwork **T**ime **P**rotocol (NTP). This can be done with the program below:
