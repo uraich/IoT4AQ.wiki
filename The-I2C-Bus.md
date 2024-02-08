@@ -20,9 +20,9 @@ For more details about the I2C protocol as it is used within our two I2C slave m
 ## The wire library
 The Arduino SDK provides [the wire library](https://www.arduino.cc/reference/en/language/functions/communication/wire/) of functions allowing to access I2C slave modules.
 In fact, for our exercises we do not really need to understand all the details of the I2C bus, since these are hidden in libraries built around the wire library (LiquidCrystal_I2C for the LCD display and RTClib for the DS1307 RTC). For an understanding of the inner workings of these libraries however, we must know how I2C works. There is also a small program supplied to the workshop (i2cScan.ino), which checks for the I2C devices connected to the bus. This can come handy to discover cabling problems and this program uses the wire library directly.
-You can also access the DS1307 without using RTClib in which case knowledge of I2C and the wire linrary is also needed.
+You can also access the DS1307 without using RTClib, in which case knowledge of I2C and the wire library is needed.
 
-The Arduino SDK provides the [Wire](https://www.arduino.cc/reference/en/language/functions/communication/wire/) giving access to the I2C protocol. The most important ones are:
+ The most important functions are:
 * WIRE.begin(): Initializes the I2C bus.
 * WIRE.startTransmission(i2c_address): creates an I2C start condition and sends the slave address
 * WIRE.endTransmission(): creates the stop condition
