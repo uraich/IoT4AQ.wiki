@@ -44,5 +44,4 @@ These are the connections needed to make I2C modules work. You can connect sever
 |SCL           | GPIO 22     |
 |SDA           | GPIO 21     |
 
-## The Wire library
 
