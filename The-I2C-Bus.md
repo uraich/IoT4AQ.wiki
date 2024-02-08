@@ -34,6 +34,7 @@ The Arduino SDK provides the [Wire](https://www.arduino.cc/reference/en/language
 ## I2C scan 
 Having a look at the protocol diagram, we can see that the slave sends and ACQ bit it it sees its address. This can be used to find out which slave i connected to the bus.
 
+![I2CScan](images/i2cscan.png)
 
 ## Hardware connections
 These are the connections needed to make I2C modules work. You can connect several modules onto the same SCL and SDA lines:
