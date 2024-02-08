@@ -21,6 +21,19 @@ For more details about the I2C protocol as it is used within our two I2C slave m
 The Arduino SDK provides [the wire library](https://www.arduino.cc/reference/en/language/functions/communication/wire/) of functions allowing to access I2C slave modules.
 In fact, for our exercises we do not really need to understand all the details of the I2C bus, since these are hidden in libraries built around the wire library (LiquidCrystal_I2C for the LCD display and RTClib for the DS1307 RTC). For an understanding of the inner workings of these libraries however, we must know how I2C works. There is also a small program supplied to the workshop, which checks for the I2C devices connected to the bus. This can come handy to discover cabling problems and this program uses the wire library directly.
 You can also access the DS1307 without using RTClib in which case knowledge of I2C and the wire linrary is also needed.
+
+The Arduino SDK provides the [Wire](https://www.arduino.cc/reference/en/language/functions/communication/wire/) giving access to the I2C protocol. The most important ones are:
+* WIRE.begin(): Initializes the I2C bus.
+* WIRE.startTransmission(i2c_address): creates an I2C start condition and sends the slave address
+* WIRE.endTransmission(): creates the stop condition
+* WIRE.write(data) or WIRE.write(string) or WIRE.write(data,data_length): sends data
+* WIRE.requestFrom(i2c_address, noOfData): requests to read a set of data
+* WIRE.available(): check if data are available
+* WIRE.read(): read a data byte
+
+## I2C scan 
+Having a look at the protocol diagram, we can see that the slave sends and ACQ bit it it sees its address. This can be used to find out which slave i connected to the bus.
+
 ## Hardware connections
 These are the connections needed to make I2C modules work. You can connect several modules onto the same SCL and SDA lines:
 |   I2C slave  |  ESP32 GPIO |
@@ -31,14 +44,4 @@ These are the connections needed to make I2C modules work. You can connect sever
 |SDA           | GPIO 21     |
 
 ## The Wire library
-The Arduino SDK provides the [Wire](https://www.arduino.cc/reference/en/language/functions/communication/wire/) giving access to the I2C protocol. The most important ones are:
-* WIRE.begin(): Initializes the I2C bus.
-* WIRE.startTransmission(i2c_address): creates an I2C start condition and sends the slave address
-* WIRE.endTransmission(): creates the stop condition
-* WIRE.write(data) or WIRE.write(string) or WIRE.write(data,data_length): sends data
-* WIRE.requestFrom(i2c_address, noOfData): requests to read a set of data
-* WIRE.available(): check if data are avaible
-* WIRE.read(): read a data byte
 
-## I2C scan 
-Having a look at the protocol diagram, we can see that the slave sends and ACQ bit it it sees its address. This can be used to find out which slave i connected to the bus.
