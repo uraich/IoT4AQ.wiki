@@ -238,7 +238,7 @@ The easiest way to get at the data is therefore
 
     void loop() {
         pms5003Data results;
-        results = pms5003.readData();
+        results = pms5003.readMeas();
         Serial.print("pm 2.5 concentration: ");
         Serial.println(results.pm2_5);
     }
