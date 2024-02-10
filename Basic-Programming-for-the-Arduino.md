@@ -217,8 +217,8 @@ In C, strings are implemented as character arrays. Characters are coded in bytes
 * compare strings: strcmp(str1,str2)
 
 ### Pointers
-Pointers are a concept that is usually very difficult to grasp by programming beginners. A pointer is indicated by a '*' before the name of the variable. In this case the variable does not contain the value but it contains the address (position in memory) where to find the value.
-When you want to access the variable itself then you use the de-referencing operator '*'.
+Pointers are a concept that is usually very difficult to grasp by programming beginners. A pointer is indicated by a '\*' before the name of the variable. In this case the variable does not contain the value but it contains the address (position in memory) where to find the value.
+When you want to access the variable itself then you use the de-referencing operator '\*'.
 Example:
 
     int a = 5; declare an integer variable and initialize it with the value 5
