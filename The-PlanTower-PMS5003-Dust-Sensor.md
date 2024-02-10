@@ -149,10 +149,10 @@ If we have 2 bytes with the values 0x37 and the value 0x82. What will be result 
 
 Let's write down the two values in bits: 0011 0111, this is 0x37 and 1000 0010 is 0x82. If now we "or" each bit:
  
-      0011 0111
-   or 1000 0010
-   ____________
-      1011 0111
+        0011 0111
+     or 1000 0010
+     ------------
+        1011 0111
 
 we will get 1011 0111 which, written in hex notation gives us 0xb7.
 If we "and" the two numbers 
