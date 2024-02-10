@@ -210,14 +210,14 @@ All there is left to do is the calculation of the checksum and this is pretty si
 
 Here are the methods (functions) of the PMS5003 class:
 
-    uint8_t      *readRaw();
-    void         printRaw(uint8_t *);
-    void         printMsg(pms5003Data *);
-    pms5003Data  *evaluate(uint8_t *);
-    int          calcChecksum(uint8_t *);
-    int          readChecksum(uint8_t *);
-    bool         verifyChecksum(uint8_t *);
-    pms5003Data  readMeas();
+    uint8_t      *readRaw();                 // reads the raw values
+    void         printRaw(uint8_t *);        // prints them
+    pms5003Data  *evaluate(uint8_t *);       // assembles the data words into a pms5003Data structure and returns a pointer to it
+    void         printMsg(pms5003Data *);    // prints the pms5003Data structure
+    int          calcChecksum(uint8_t *);    // calculates the checksum
+    int          readChecksum(uint8_t *);    // retrieves the checksum from the protocol
+    bool         verifyChecksum(uint8_t *);  // returns true is the checksums match, false otherwise
+    pms5003Data  readMeas();                 // combines readRaw, evaluate, verifyChecksum and returns a filled result pms5003Data structure
 
 readRaw() reads the PMS5003 protocol and returns a pointer to the 32 byte values
 printRaw() takes a pointer to the raw data and prints the inn hex
