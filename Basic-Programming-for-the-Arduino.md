@@ -228,7 +228,7 @@ Example:
 
 Example with character strings:
 
-    char hello[] = "Hello World");
+    char hello[] = "Hello World";
     char *helloPtr;    // declaration of the pointer variable (it is not initialized yet)
     char c; 
     helloPtr = hello;  // helloPtr now contains the memory address of the first character of the hello[] string
