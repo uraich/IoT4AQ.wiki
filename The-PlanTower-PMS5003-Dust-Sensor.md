@@ -149,7 +149,7 @@ If we have 2 bytes with the values 0x37 and the value 0x82. What will be result 
 
 Let's write down the two values in bits: 0011 0111, this is 0x37 and 1000 0010 is 0x82. If now we "or" each bit we will get 1011 0111 which, written in hex notation gives us 0xb7
 If we "and" the two numbers we get 0000 0010 which is 0x02.
-If we shift the 0x37 by one bit:#
+If we shift the 0x37 by one bit:
 
     uint8_t c = 0x37 << 1; 
 then we will get 0011 0111 -> 0110 1110 = 0x6e, which corresponds to a multiplication by 2 (check with your calculator)
