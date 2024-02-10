@@ -151,7 +151,7 @@ Let's write down the two values in bits: 0011 0111, this is 0x37 and 1000 0010 i
  
       0011 0111
    or 1000 0010
-   ------------
+   ____________
       1011 0111
 
 we will get 1011 0111 which, written in hex notation gives us 0xb7.
