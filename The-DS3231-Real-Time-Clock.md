@@ -46,10 +46,11 @@ When accessing the DS3231 using straight I2C functions provided by the [Wire lib
     #define DS3231_ADDRESS 0x68 // I2C address of the DS3231 chip
     #define DS3231_TIME    0x00 // register start address of the time and date registers
     #define DS3231_CTRL    0x0e // address of control register
+    #define DS3231_STATUS  0x0f // address of status register
     #define TIME_SIZE         8 // number of time and date registers
 
     ... in setup():
-    byte err,ctrl;
+    byte err,ctrl,status;
     int bytes_read = 0;
     char ds1307TimeBuf[TIME_SIZE];  // save the date and time values into this buffer
     char *ds1307TimeBufPtr = ds1307TimeBuf;
@@ -62,11 +63,17 @@ When accessing the DS3231 using straight I2C functions provided by the [Wire lib
     Wire.beginTransmission(DS3231_CTRL);
     Wire.write(DS3231_CTRL); // write the control register address
     Wire.endTransmission(); 
-    Wire.requestFrom(DS3231_ADDRESS,1); // ask for 1 byte
+    Wire.requestFrom(DS3231_ADDRESS,2); // ask for 1 byte
     while (!Wire.available()) ;         // wait until the data are ready
     ctrl = Wire.read();                 // get the contents of the control register
+    while (!Wire.available()) ;         // wait until the data are ready
+    status = Wire.read();               // get the contents of the status register
     if (ctrl & 0x80) {
         Serial.println("Oscillator is not running");
+        return;
+    }
+    if (status & 0x80) {
+        Serial.println("Oscillator was switched off");
         return;
     }                              
     // now we can read the time registers   
