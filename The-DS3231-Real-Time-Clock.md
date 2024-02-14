@@ -113,7 +113,7 @@ A typical program to read the DS3231 would do this:
             Serial.println("Please check the wiring");
             return;
         }
-        if (!ds3231.isrunning()) {
+        if (ds3231.powerLost()) {
             Serial.println("DS3231 Oscillator is switched off");
             Serial.println("Please run a program to set the DS3231, which switches the oscillator on");
             return;
