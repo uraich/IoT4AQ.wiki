@@ -95,8 +95,8 @@ Here is an example:
     void loop() {
       float a = 123.45;
       int b = 345;
-      char floatBuf[10];
-      char decIntBuf[10];
+      char floatBuf[10];        // make sure your buffer is big enough
+      char decIntBuf[10];       // in case of the float: 6 chars + terminating zero
       char hexIntBuf[10];
 
       itoa(b,decIntBuf,10);     // converts integer to string with base 10 (decimal)
