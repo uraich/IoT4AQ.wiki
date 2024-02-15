@@ -89,6 +89,7 @@ and then only write the measured values at the wanted positions. This avoids fli
 The LCD display only takes characters coded in ASCII (**A**merican **S**tandard **C**ode for **I**nformation **I**nterchange) format.However, the measured values we get are integers or floats, which must be converted to text strings. There are different ways to accomplish this. Here we give just one example, using the _itoa_ (integer to ascii) and _dtostrf_ functions:
 * itoa(intValue,charBuf,numberBase)
 * dtostrf(floatValue,min_width,num_digits_after_decimal,string_buf)
+
 Here is an example:
 
     void loop() {
