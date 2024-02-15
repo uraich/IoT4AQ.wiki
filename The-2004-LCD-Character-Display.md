@@ -84,3 +84,33 @@ In case of the measurement data, we can write the frame in setup():
     humidity:       %
 
 and then only write the measured values at the wanted positions. This avoids flicker.
+
+## Converting numbers to strings
+The LCD display only takes characters coded in ASCII (**A**merican **S**tandard **C**ode for **I**nformation **I**nterchange) format.However, the measured values we get are integers or floats, which must be converted to text strings. There are different ways to accomplish this. Here we give just one example, using the _itoa_ (integer to ascii) and _dtostrf_ functions:
+* itoa(intValue,charBuf,numberBase)
+* dtostrf(floatValue,min_width,num_digits_after_decimal,string_buf)
+Here is an example:
+
+    void loop() {
+      float a = 123.45;
+      int b = 345;
+      char floatBuf[10];
+      char decIntBuf[10];
+      char hexIntBuf[10];
+
+      itoa(b,decIntBuf,10);     // converts integer to string with base 10 (decimal)
+      itoa(b,hexIntBuf,16);     // converts integer to string with base 16 (hex) 
+      dtostrf(a,3,2,floatBuf);  // converts float to string
+
+      Serial.print("Converted int to decimal: ");
+      Serial.println(decIntBuf);
+
+      Serial.print("Converted int to hex: 0x");
+      Serial.println(hexIntBuf); 
+
+      Serial.print("Converted float: ");
+      Serial.println(floatBuf);
+
+      Serial.println();
+      delay(10000);
+    }
