@@ -31,4 +31,16 @@ To get connected to the router, this is what needs to be done:
 ## Scanning the networks
 In order to scan visible WiFi networks we must first disconnect from the network we may be connected to. After that a call to 
 
+    int noOfNetworks = WiFi.scanNetworks(false,true); //parameters: asynchronous, show hidden networks
+    for (i=0; i<noOfNetworks; i++) {
+        String ssidName = WiFi.SSID(i); gives you the SSID
+        wifi_auth_mode_t encrType = WiFi.encryptionType(i); the encryption type
+        int32_t rssi = Wifi.RSSI(uint8_t networkItem);
+        int8_t *bssid = Wifi.BSSID(uint8_t networkItem);
+        String bssid_str = Wifi.BSSIDstr(uint8_t networkItem);
+        int32_t channel_no = Wifi.channel(uint8_t networkItem);
+        
+    }
+
+This information can be printed in a table, which will give you:
     
