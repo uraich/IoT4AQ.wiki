@@ -47,7 +47,7 @@ This information can be printed in a table, which will give you: (these are the 
 
 ## Using the network
 Once your ESP32 is connected to the network you can use Internet services:
-* Get the current date and time from NTP (*N*etwork *T*ime *P*rotocol)  
+* Get the current date and time from NTP (**N**etwork **T**ime **P**rotocol)  
 * Run TCP and/or UDP protocols
 * Use the socket interface to implement a TCP client or TCP server
 * Implement a WEB server
