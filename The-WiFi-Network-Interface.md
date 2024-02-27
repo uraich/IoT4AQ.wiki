@@ -36,7 +36,7 @@ In order to scan visible WiFi networks we must first disconnect from the network
         String ssidName = WiFi.SSID(i);                         // gives you the SSID
         wifi_auth_mode_t encrType = WiFi.encryptionType(i);     // the encryption type
         int32_t rssi = Wifi.RSSI(uint8_t networkItem);          // the signal strength
-        int8_t *bssid = Wifi.BSSID(uint8_t networkItem);        // the MAC address as 6 uint8_t values
+        uint8_t *bssid = Wifi.BSSID(uint8_t networkItem);       // the MAC address as 6 uint8_t values
         String bssid_str = Wifi.BSSIDstr(uint8_t networkItem);  // the MAC address as a String
         int32_t channel_no = Wifi.channel(uint8_t networkItem); // the channel number      
     }
