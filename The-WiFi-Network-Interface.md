@@ -44,4 +44,11 @@ In order to scan visible WiFi networks we must first disconnect from the network
 This information can be printed in a table, which will give you: (these are the networks I see in my home)
 
 ![wifi scan](images/wifi_scan.png)
-    
+
+## Using the network
+Once your ESP32 is connected to the network you can use Internet services:
+* Get the current date and time from NTP (*N*etwork *T*ime *P*rotocol)  
+* Run TCP and/or UDP protocols
+* Use the socket interface to implement a TCP client or TCP server
+* Implement a WEB server
+* Run the REST (HTTP) or MQTT protocols to connect to cloud services like ThingSpeak
