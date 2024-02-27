@@ -38,8 +38,7 @@ In order to scan visible WiFi networks we must first disconnect from the network
         int32_t rssi = Wifi.RSSI(uint8_t networkItem);
         int8_t *bssid = Wifi.BSSID(uint8_t networkItem);
         String bssid_str = Wifi.BSSIDstr(uint8_t networkItem);
-        int32_t channel_no = Wifi.channel(uint8_t networkItem);
-        
+        int32_t channel_no = Wifi.channel(uint8_t networkItem);        
     }
 
 This information can be printed in a table, which will give you: (these are the networks I see in my home)
