@@ -43,4 +43,6 @@ In order to scan visible WiFi networks we must first disconnect from the network
     }
 
 This information can be printed in a table, which will give you:
+
+![wifi scan](images/wifi:scan.png)
     
