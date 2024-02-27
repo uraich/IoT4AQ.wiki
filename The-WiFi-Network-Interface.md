@@ -5,7 +5,7 @@ The WiFi interface can be configured to be
 * a station interface
 When being configured as a station interface there is no need for a router. The ESP32 communicates with other computers through a local network. It has a fixed IP address: 192.168.4.1 and it has no access to the Internet.
 
-In case of a station interface, and this is what we will use, the ESP32 connects to a router and will be seen on the network with and IP address attributed be DHCP (**D**ynamic **H**ost **C**onfiguration **P**rotocol). In this case you need to know the SSID (**S**ervice **S**et **ID**entidier) which is the name of your network, and the password of your router. The ESP32 becomes a normal node on your network and it has Internet access.
+In case of a station interface, and this is what we will use, the ESP32 connects to a router and will be seen on the network with an IP address attributed be DHCP (**D**ynamic **H**ost **C**onfiguration **P**rotocol). In this case you need to know the SSID (**S**ervice **S**et **ID**entidier) which is the name of your network, and the password of your router. The ESP32 becomes a normal node on your network and it has Internet access.
 ## The WiFi library
 The WiFi library is part of the ESP32 package for the Arduino and must not be separately installed. We do not have the time to explore all the possibilities of network access, the different protocols, clients, servers ... and this page is therefore restricted to the bare minimum needed to make the IoT4AQ demo run.
 
