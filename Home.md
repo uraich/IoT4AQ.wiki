@@ -1,5 +1,6 @@
 # Welcome to the IoT4AQ Wiki!
-## The course content has been rejected by the organizer of the workshop. This repository and the associate Wiki are therefore obsolete.
+## The course content has been rejected by the organizer of the workshop. 
+This repository and the associate Wiki are therefore obsolete.
 ## Introduction
 Part of the IoT4AQ project was a 2 day hands-on workshop during which a simple Air Quality system is assembled. It consists of 
 * a ESP32-DevKitC WROOM CPU
