@@ -42,6 +42,7 @@ Here we see that two slaves are connected:
 
 ## Hardware connections
 These are the connections needed to make I2C modules work. You can connect several modules onto the same SCL and SDA lines:
+
 |   I2C slave  |  ESP32 GPIO |
 |:------------:|:-----------:|
 |Vcc           | 3.3V        |
